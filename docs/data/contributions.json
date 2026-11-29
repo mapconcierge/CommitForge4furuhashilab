@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:02:00.720Z",
+  "generated_at": "2026-11-29T22:02:10.772Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -24,8 +24,8 @@
   "organization_summary": [
     {
       "org": "furuhashilab",
-      "repoCount": 165,
-      "attributedCount": 106
+      "repoCount": 167,
+      "attributedCount": 108
     }
   ],
   "members": [
@@ -3135,6 +3135,14 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
+          "pushedAt": "2026-11-29"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
           "pushedAt": "2026-11-28"
         },
         {
@@ -3144,14 +3152,6 @@
           "forks": 0,
           "createdAt": "2026-09-15",
           "pushedAt": "2026-11-28"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-11-27"
         },
         {
           "name": "mapconcierge/glTF2OSM3D",
@@ -8712,8 +8712,8 @@
       "login": "21Rensei",
       "name": null,
       "totals": {
-        "commits": 64,
-        "issues": 16,
+        "commits": 70,
+        "issues": 18,
         "pullRequests": 3,
         "reviews": 0
       },
@@ -9094,14 +9094,18 @@
         },
         {
           "month": "2026-11",
-          "commits": 11,
-          "issues": 3,
+          "commits": 17,
+          "issues": 5,
           "pullRequests": 3,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/2026gsc_RenseiInoue",
               "count": 10
+            },
+            {
+              "name": "furuhashilab/2026youth2_Join_YouthMappers",
+              "count": 6
             },
             {
               "name": "goshuin-map/.github",
@@ -9202,6 +9206,10 @@
         {
           "date": "2026-11-12",
           "count": 1
+        },
+        {
+          "date": "2026-11-29",
+          "count": 8
         }
       ],
       "topRepositories": [
@@ -9216,6 +9224,10 @@
         {
           "name": "furuhashilab/2025gsc_RenseiInoue",
           "count": 14
+        },
+        {
+          "name": "furuhashilab/2026youth2_Join_YouthMappers",
+          "count": 6
         },
         {
           "name": "furuhashilab/Drone1_PLATEAU_Data-Import",
@@ -9234,6 +9246,14 @@
           "forks": 0,
           "createdAt": "2025-09-19",
           "pushedAt": "2025-09-19"
+        },
+        {
+          "name": "furuhashilab/2026youth2_Join_YouthMappers",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-11-29",
+          "pushedAt": "2026-11-29"
         },
         {
           "name": "furuhashilab/Hachathon_Oct_RenseiInoue",
@@ -10414,9 +10434,9 @@
       "login": "yudai1206",
       "name": null,
       "totals": {
-        "commits": 201,
+        "commits": 209,
         "issues": 12,
-        "pullRequests": 35,
+        "pullRequests": 36,
         "reviews": 1
       },
       "monthly": [
@@ -10924,14 +10944,18 @@
         },
         {
           "month": "2026-11",
-          "commits": 6,
+          "commits": 14,
           "issues": 0,
-          "pullRequests": 4,
+          "pullRequests": 5,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/2026gsc_YudaiKato",
-              "count": 6
+              "count": 11
+            },
+            {
+              "name": "furuhashilab/youthmappers4agu_prototype",
+              "count": 3
             }
           ]
         }
@@ -11187,13 +11211,17 @@
         },
         {
           "date": "2026-11-28",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-11-29",
+          "count": 8
         }
       ],
       "topRepositories": [
         {
           "name": "furuhashilab/2026gsc_YudaiKato",
-          "count": 50
+          "count": 55
         },
         {
           "name": "furuhashilab/2025gsc_YudaiKato",
@@ -11239,7 +11267,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-10-22"
+          "pushedAt": "2026-11-29"
         },
         {
           "name": "yudai1206/Hackathon_Oct_YudaiKato",
@@ -11426,6 +11454,14 @@
           "pushedAt": "2023-02-09"
         },
         {
+          "name": "furuhashilab/youthmappers4agu_prototype",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-11-29",
+          "pushedAt": "2026-11-29"
+        },
+        {
           "name": "furuhashilab/Hackathon_Oct_YudaiKato",
           "isFork": false,
           "stars": 0,
@@ -11439,7 +11475,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-11-28"
+          "pushedAt": "2026-11-29"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
@@ -14185,7 +14221,7 @@
       "totals": {
         "commits": 328,
         "issues": 38,
-        "pullRequests": 30,
+        "pullRequests": 32,
         "reviews": 0
       },
       "monthly": [
@@ -14674,7 +14710,7 @@
           "month": "2026-11",
           "commits": 108,
           "issues": 14,
-          "pullRequests": 22,
+          "pullRequests": 24,
           "reviews": 0,
           "repos": [
             {
@@ -15216,6 +15252,10 @@
         {
           "date": "2026-11-28",
           "count": 34
+        },
+        {
+          "date": "2026-11-29",
+          "count": 2
         }
       ],
       "topRepositories": [
@@ -16754,7 +16794,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-10-17",
-          "pushedAt": "2026-11-28"
+          "pushedAt": "2026-11-29"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_TomoyaAiko",
