@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:02:10.772Z",
+  "generated_at": "2026-12-01T05:33:35.849Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -24,8 +24,8 @@
   "organization_summary": [
     {
       "org": "furuhashilab",
-      "repoCount": 167,
-      "attributedCount": 108
+      "repoCount": 168,
+      "attributedCount": 109
     }
   ],
   "members": [
@@ -33,8 +33,8 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1624,
-        "issues": 397,
+        "commits": 1655,
+        "issues": 399,
         "pullRequests": 72,
         "reviews": 0
       },
@@ -1460,14 +1460,14 @@
         },
         {
           "month": "2026-11",
-          "commits": 91,
-          "issues": 7,
+          "commits": 119,
+          "issues": 9,
           "pullRequests": 2,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 55
+              "count": 83
             },
             {
               "name": "furuhashilab/www_furuhashiab_com",
@@ -1492,6 +1492,19 @@
             {
               "name": "gsc-aoyama/logos4gsc",
               "count": 1
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 3,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": [
+            {
+              "name": "mapconcierge/KMLEarthPro",
+              "count": 3
             }
           ]
         }
@@ -3084,12 +3097,20 @@
         {
           "date": "2026-11-28",
           "count": 10
+        },
+        {
+          "date": "2026-11-30",
+          "count": 27
+        },
+        {
+          "date": "2026-12-01",
+          "count": 6
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 87
+          "count": 115
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3130,12 +3151,20 @@
       ],
       "repos": [
         {
+          "name": "mapconcierge/KMLEarthPro",
+          "isFork": false,
+          "stars": 19,
+          "forks": 1,
+          "createdAt": "2026-09-15",
+          "pushedAt": "2026-12-01"
+        },
+        {
           "name": "mapconcierge/MediumArchive4furuhashilab",
           "isFork": false,
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-11-29"
+          "pushedAt": "2026-11-30"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3143,15 +3172,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-11-28"
-        },
-        {
-          "name": "mapconcierge/KMLEarthPro",
-          "isFork": false,
-          "stars": 17,
-          "forks": 0,
-          "createdAt": "2026-09-15",
-          "pushedAt": "2026-11-28"
+          "pushedAt": "2026-11-29"
         },
         {
           "name": "mapconcierge/glTF2OSM3D",
@@ -5576,6 +5597,14 @@
               "count": 6
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -6455,6 +6484,14 @@
               "count": 8
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -7151,6 +7188,14 @@
               "count": 5
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -7873,6 +7918,14 @@
           "pullRequests": 0,
           "reviews": 0,
           "repos": []
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -8475,6 +8528,14 @@
               "count": 15
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -9112,6 +9173,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -9695,6 +9764,14 @@
               "count": 40
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -10269,6 +10346,14 @@
               "count": 6
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -10434,9 +10519,9 @@
       "login": "yudai1206",
       "name": null,
       "totals": {
-        "commits": 209,
-        "issues": 12,
-        "pullRequests": 36,
+        "commits": 224,
+        "issues": 16,
+        "pullRequests": 40,
         "reviews": 1
       },
       "monthly": [
@@ -10944,9 +11029,9 @@
         },
         {
           "month": "2026-11",
-          "commits": 14,
-          "issues": 0,
-          "pullRequests": 5,
+          "commits": 22,
+          "issues": 2,
+          "pullRequests": 7,
           "reviews": 0,
           "repos": [
             {
@@ -10954,8 +11039,29 @@
               "count": 11
             },
             {
-              "name": "furuhashilab/youthmappers4agu_prototype",
-              "count": 3
+              "name": "furuhashilab/Yokozeweb",
+              "count": 7
+            },
+            {
+              "name": "furuhashilab/youthmappersAGUweb",
+              "count": 4
+            }
+          ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 7,
+          "issues": 2,
+          "pullRequests": 2,
+          "reviews": 0,
+          "repos": [
+            {
+              "name": "furuhashilab/Yokozeweb",
+              "count": 6
+            },
+            {
+              "name": "furuhashilab/youthmappersAGUweb",
+              "count": 1
             }
           ]
         }
@@ -11216,6 +11322,14 @@
         {
           "date": "2026-11-29",
           "count": 8
+        },
+        {
+          "date": "2026-11-30",
+          "count": 1
+        },
+        {
+          "date": "2026-12-01",
+          "count": 22
         }
       ],
       "topRepositories": [
@@ -11244,6 +11358,10 @@
           "count": 9
         },
         {
+          "name": "furuhashilab/Yokozeweb",
+          "count": 7
+        },
+        {
           "name": "furuhashilab/YOKOZEatlas2026",
           "count": 7
         },
@@ -11254,10 +11372,6 @@
         {
           "name": "furuhashilab/Hackathon_Oct_YudaiKato",
           "count": 6
-        },
-        {
-          "name": "yudai1206/Hackathon_202605",
-          "count": 5
         }
       ],
       "repos": [
@@ -11454,12 +11568,20 @@
           "pushedAt": "2023-02-09"
         },
         {
-          "name": "furuhashilab/youthmappers4agu_prototype",
+          "name": "furuhashilab/Yokozeweb",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-11-30",
+          "pushedAt": "2026-12-01"
+        },
+        {
+          "name": "furuhashilab/youthmappersAGUweb",
           "isFork": false,
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-11-29",
-          "pushedAt": "2026-11-29"
+          "pushedAt": "2026-12-01"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_YudaiKato",
@@ -11896,6 +12018,14 @@
               "count": 2
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -12558,6 +12688,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -13682,6 +13820,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -14221,7 +14367,7 @@
       "totals": {
         "commits": 328,
         "issues": 38,
-        "pullRequests": 32,
+        "pullRequests": 39,
         "reviews": 0
       },
       "monthly": [
@@ -14710,7 +14856,7 @@
           "month": "2026-11",
           "commits": 108,
           "issues": 14,
-          "pullRequests": 24,
+          "pullRequests": 29,
           "reviews": 0,
           "repos": [
             {
@@ -14734,6 +14880,14 @@
               "count": 2
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 2,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -15256,6 +15410,14 @@
         {
           "date": "2026-11-29",
           "count": 2
+        },
+        {
+          "date": "2026-11-30",
+          "count": 3
+        },
+        {
+          "date": "2026-12-01",
+          "count": 4
         }
       ],
       "topRepositories": [
@@ -16557,6 +16719,14 @@
               "count": 4
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -16794,7 +16964,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-10-17",
-          "pushedAt": "2026-11-29"
+          "pushedAt": "2026-12-01"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_TomoyaAiko",
@@ -17193,6 +17363,14 @@
               "count": 18
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -17631,6 +17809,14 @@
               "count": 13
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -18117,6 +18303,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -18588,6 +18782,14 @@
               "count": 7
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -19078,6 +19280,14 @@
               "count": 13
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -19549,6 +19759,14 @@
               "count": 20
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -20014,6 +20232,14 @@
               "count": 23
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -20467,6 +20693,14 @@
               "count": 6
             }
           ]
+        },
+        {
+          "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
