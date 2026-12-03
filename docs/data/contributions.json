@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:55:38.842Z",
+  "generated_at": "2026-12-03T17:02:50.548Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,7 +33,7 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1664,
+        "commits": 1667,
         "issues": 400,
         "pullRequests": 72,
         "reviews": 0
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 8,
+          "commits": 11,
           "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 7
+              "count": 10
             },
             {
               "name": "furuhashilab/LearnMapTiles",
@@ -3113,12 +3113,16 @@
         {
           "date": "2026-12-02",
           "count": 2
+        },
+        {
+          "date": "2026-12-03",
+          "count": 3
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 119
+          "count": 122
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3159,20 +3163,12 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/MediumArchive4furuhashilab",
-          "isFork": false,
-          "stars": 0,
-          "forks": 1,
-          "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-01"
-        },
-        {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-01"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3180,6 +3176,14 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-02"
+        },
+        {
+          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "isFork": false,
+          "stars": 0,
+          "forks": 1,
+          "createdAt": "2026-08-16",
           "pushedAt": "2026-12-01"
         },
         {
@@ -6753,7 +6757,7 @@
       "login": "shocpsa",
       "name": "ShotaArakawa",
       "totals": {
-        "commits": 186,
+        "commits": 187,
         "issues": 25,
         "pullRequests": 0,
         "reviews": 0
@@ -7199,14 +7203,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 2,
+          "commits": 3,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/2026gsc_ShotaArakawa",
-              "count": 2
+              "count": 3
             }
           ]
         }
@@ -7427,6 +7431,10 @@
         {
           "date": "2026-12-01",
           "count": 4
+        },
+        {
+          "date": "2026-12-03",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -7440,7 +7448,7 @@
         },
         {
           "name": "furuhashilab/2026gsc_ShotaArakawa",
-          "count": 16
+          "count": 17
         },
         {
           "name": "furuhashilab/MtBUKO3D4capsule",
@@ -7510,7 +7518,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-04",
-          "pushedAt": "2026-12-01"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "furuhashilab/Nov_2025VF_hackathon",
@@ -10536,9 +10544,9 @@
       "login": "yudai1206",
       "name": null,
       "totals": {
-        "commits": 224,
+        "commits": 242,
         "issues": 16,
-        "pullRequests": 40,
+        "pullRequests": 47,
         "reviews": 1
       },
       "monthly": [
@@ -11067,18 +11075,22 @@
         },
         {
           "month": "2026-12",
-          "commits": 7,
+          "commits": 25,
           "issues": 2,
-          "pullRequests": 2,
+          "pullRequests": 9,
           "reviews": 0,
           "repos": [
             {
+              "name": "furuhashilab/2026gsc_YudaiKato",
+              "count": 13
+            },
+            {
               "name": "furuhashilab/Yokozeweb",
-              "count": 6
+              "count": 10
             },
             {
               "name": "furuhashilab/youthmappersAGUweb",
-              "count": 1
+              "count": 2
             }
           ]
         }
@@ -11347,12 +11359,16 @@
         {
           "date": "2026-12-01",
           "count": 22
+        },
+        {
+          "date": "2026-12-03",
+          "count": 25
         }
       ],
       "topRepositories": [
         {
           "name": "furuhashilab/2026gsc_YudaiKato",
-          "count": 55
+          "count": 68
         },
         {
           "name": "furuhashilab/2025gsc_YudaiKato",
@@ -11361,6 +11377,10 @@
         {
           "name": "yudai1206/yudai1206",
           "count": 15
+        },
+        {
+          "name": "furuhashilab/Yokozeweb",
+          "count": 11
         },
         {
           "name": "yudai1206/YOKOZEAtlas2026_FootwayNaigation",
@@ -11373,10 +11393,6 @@
         {
           "name": "furuhashilab/MtBUKO3D4capsule",
           "count": 9
-        },
-        {
-          "name": "furuhashilab/Yokozeweb",
-          "count": 7
         },
         {
           "name": "furuhashilab/YOKOZEatlas2026",
@@ -11590,7 +11606,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-11-30",
-          "pushedAt": "2026-12-01"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "furuhashilab/youthmappersAGUweb",
@@ -11598,7 +11614,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-11-29",
-          "pushedAt": "2026-12-01"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_YudaiKato",
@@ -11614,7 +11630,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-11-29"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
@@ -12160,9 +12176,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 264,
+        "commits": 273,
         "issues": 45,
-        "pullRequests": 20,
+        "pullRequests": 22,
         "reviews": 0
       },
       "monthly": [
@@ -12708,11 +12724,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 9,
           "issues": 0,
-          "pullRequests": 1,
+          "pullRequests": 3,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "usakooon/gci-learning-portfolio",
+              "count": 9
+            }
+          ]
         }
       ],
       "daily": [
@@ -13026,7 +13047,11 @@
         },
         {
           "date": "2026-12-02",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-03",
+          "count": 10
         }
       ],
       "topRepositories": [
@@ -13067,8 +13092,8 @@
           "count": 12
         },
         {
-          "name": "usakooon/Church_orientation_angles",
-          "count": 9
+          "name": "usakooon/gci-learning-portfolio",
+          "count": 11
         }
       ],
       "repos": [
@@ -13078,7 +13103,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-02"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "usakooon/research-portfolio",
