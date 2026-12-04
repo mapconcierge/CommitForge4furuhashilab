@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T17:02:50.548Z",
+  "generated_at": "2026-12-04T22:22:05.448Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,7 +33,7 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1667,
+        "commits": 1676,
         "issues": 400,
         "pullRequests": 72,
         "reviews": 0
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 11,
+          "commits": 20,
           "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 10
+              "count": 19
             },
             {
               "name": "furuhashilab/LearnMapTiles",
@@ -3116,13 +3116,17 @@
         },
         {
           "date": "2026-12-03",
-          "count": 3
+          "count": 4
+        },
+        {
+          "date": "2026-12-04",
+          "count": 8
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 122
+          "count": 131
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3168,7 +3172,7 @@
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-03"
+          "pushedAt": "2026-12-04"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3176,7 +3180,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-02"
+          "pushedAt": "2026-12-03"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
