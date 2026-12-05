@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:22:05.448Z",
+  "generated_at": "2026-12-05T22:11:19.441Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -3167,20 +3167,20 @@
       ],
       "repos": [
         {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-04"
+        },
+        {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
           "pushedAt": "2026-12-04"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-03"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
@@ -12180,9 +12180,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 273,
+        "commits": 279,
         "issues": 45,
-        "pullRequests": 22,
+        "pullRequests": 23,
         "reviews": 0
       },
       "monthly": [
@@ -12728,14 +12728,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 9,
+          "commits": 15,
           "issues": 0,
-          "pullRequests": 3,
+          "pullRequests": 4,
           "reviews": 0,
           "repos": [
             {
               "name": "usakooon/gci-learning-portfolio",
-              "count": 9
+              "count": 15
             }
           ]
         }
@@ -13056,6 +13056,10 @@
         {
           "date": "2026-12-03",
           "count": 10
+        },
+        {
+          "date": "2026-12-05",
+          "count": 7
         }
       ],
       "topRepositories": [
@@ -13070,6 +13074,10 @@
         {
           "name": "usakooon/theta_3dgs_Sagamihara",
           "count": 19
+        },
+        {
+          "name": "usakooon/gci-learning-portfolio",
+          "count": 17
         },
         {
           "name": "furuhashilab/2026gsc2_HinakoTerado",
@@ -13094,10 +13102,6 @@
         {
           "name": "usakooon/night-walk-photomap",
           "count": 12
-        },
-        {
-          "name": "usakooon/gci-learning-portfolio",
-          "count": 11
         }
       ],
       "repos": [
@@ -13107,7 +13111,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-03"
+          "pushedAt": "2026-12-05"
         },
         {
           "name": "usakooon/research-portfolio",
