@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:11:19.441Z",
+  "generated_at": "2026-12-06T22:16:07.212Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,7 +33,7 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1676,
+        "commits": 1701,
         "issues": 400,
         "pullRequests": 72,
         "reviews": 0
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 20,
+          "commits": 45,
           "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 19
+              "count": 44
             },
             {
               "name": "furuhashilab/LearnMapTiles",
@@ -3121,12 +3121,16 @@
         {
           "date": "2026-12-04",
           "count": 8
+        },
+        {
+          "date": "2026-12-06",
+          "count": 25
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 131
+          "count": 156
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3167,12 +3171,12 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/CommitForge4furuhashilab",
+          "name": "mapconcierge/MediumArchive4furuhashilab",
           "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-04"
+          "stars": 0,
+          "forks": 1,
+          "createdAt": "2026-08-16",
+          "pushedAt": "2026-12-06"
         },
         {
           "name": "mapconcierge/KMLEarthPro",
@@ -3180,15 +3184,15 @@
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-04"
+          "pushedAt": "2026-12-06"
         },
         {
-          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "name": "mapconcierge/CommitForge4furuhashilab",
           "isFork": false,
-          "stars": 0,
-          "forks": 1,
-          "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-01"
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-05"
         },
         {
           "name": "mapconcierge/glTF2OSM3D",
