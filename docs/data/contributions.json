@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T22:16:07.212Z",
+  "generated_at": "2026-12-08T04:01:18.663Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -24,8 +24,8 @@
   "organization_summary": [
     {
       "org": "furuhashilab",
-      "repoCount": 168,
-      "attributedCount": 109
+      "repoCount": 169,
+      "attributedCount": 110
     }
   ],
   "members": [
@@ -33,8 +33,8 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1701,
-        "issues": 400,
+        "commits": 1725,
+        "issues": 401,
         "pullRequests": 72,
         "reviews": 0
       },
@@ -1497,14 +1497,18 @@
         },
         {
           "month": "2026-12",
-          "commits": 45,
-          "issues": 1,
+          "commits": 69,
+          "issues": 2,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 44
+              "count": 51
+            },
+            {
+              "name": "mapconcierge/MapboxStudio4styling",
+              "count": 17
             },
             {
               "name": "furuhashilab/LearnMapTiles",
@@ -3125,12 +3129,16 @@
         {
           "date": "2026-12-06",
           "count": 25
+        },
+        {
+          "date": "2026-12-07",
+          "count": 26
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 156
+          "count": 163
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3176,7 +3184,15 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-06"
+          "pushedAt": "2026-12-07"
+        },
+        {
+          "name": "mapconcierge/MapboxStudio4styling",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-07",
+          "pushedAt": "2026-12-07"
         },
         {
           "name": "mapconcierge/KMLEarthPro",
@@ -3184,7 +3200,7 @@
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-06"
+          "pushedAt": "2026-12-07"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3192,7 +3208,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-05"
+          "pushedAt": "2026-12-06"
         },
         {
           "name": "mapconcierge/glTF2OSM3D",
@@ -4763,14 +4779,6 @@
           "pushedAt": "2018-10-12"
         },
         {
-          "name": "mapconcierge/robosat",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2018-10-01",
-          "pushedAt": "2018-09-27"
-        },
-        {
           "name": "furuhashilab/ITskillBootCamp2026",
           "isFork": false,
           "stars": 0,
@@ -5088,7 +5096,7 @@
       "login": "akidinosaurs",
       "name": "Aki Sato",
       "totals": {
-        "commits": 366,
+        "commits": 369,
         "issues": 80,
         "pullRequests": 10,
         "reviews": 0
@@ -5620,11 +5628,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 3,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "akidinosaurs/urban-conversion-map",
+              "count": 3
+            }
+          ]
         }
       ],
       "daily": [
@@ -5839,6 +5852,10 @@
         {
           "date": "2026-11-17",
           "count": 31
+        },
+        {
+          "date": "2026-12-07",
+          "count": 4
         }
       ],
       "topRepositories": [
@@ -5884,6 +5901,14 @@
         }
       ],
       "repos": [
+        {
+          "name": "akidinosaurs/urban-conversion-map",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-07",
+          "pushedAt": "2026-12-07"
+        },
         {
           "name": "akidinosaurs/Areas-with-underdeveloped-land-use-potential",
           "isFork": false,
@@ -6765,7 +6790,7 @@
       "login": "shocpsa",
       "name": "ShotaArakawa",
       "totals": {
-        "commits": 187,
+        "commits": 189,
         "issues": 25,
         "pullRequests": 0,
         "reviews": 0
@@ -7211,7 +7236,7 @@
         },
         {
           "month": "2026-12",
-          "commits": 3,
+          "commits": 5,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
@@ -7219,6 +7244,10 @@
             {
               "name": "furuhashilab/2026gsc_ShotaArakawa",
               "count": 3
+            },
+            {
+              "name": "furuhashilab/YokozeGacha_Flowerpot",
+              "count": 2
             }
           ]
         }
@@ -7443,6 +7472,10 @@
         {
           "date": "2026-12-03",
           "count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 2
         }
       ],
       "topRepositories": [
@@ -7475,15 +7508,15 @@
           "count": 5
         },
         {
+          "name": "furuhashilab/YokozeGacha_Flowerpot",
+          "count": 2
+        },
+        {
           "name": "furuhashilab/Nov_2025VF_hackathon",
           "count": 1
         },
         {
           "name": "shocpsa/Gyoda-City_TouristMap",
-          "count": 1
-        },
-        {
-          "name": "furuhashilab/-SNS-",
           "count": 1
         }
       ],
@@ -7511,6 +7544,14 @@
           "forks": 0,
           "createdAt": "2025-07-09",
           "pushedAt": "2025-07-09"
+        },
+        {
+          "name": "furuhashilab/YokozeGacha_Flowerpot",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-07",
+          "pushedAt": "2026-12-07"
         },
         {
           "name": "furuhashilab/gyoda-kakikomi-map",
@@ -8806,7 +8847,7 @@
       "login": "21Rensei",
       "name": null,
       "totals": {
-        "commits": 70,
+        "commits": 71,
         "issues": 18,
         "pullRequests": 3,
         "reviews": 0
@@ -9209,11 +9250,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 1,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/2026youth2_Join_YouthMappers",
+              "count": 1
+            }
+          ]
         }
       ],
       "daily": [
@@ -9312,6 +9358,10 @@
         {
           "date": "2026-11-29",
           "count": 8
+        },
+        {
+          "date": "2026-12-07",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -9329,7 +9379,7 @@
         },
         {
           "name": "furuhashilab/2026youth2_Join_YouthMappers",
-          "count": 6
+          "count": 7
         },
         {
           "name": "furuhashilab/Drone1_PLATEAU_Data-Import",
@@ -9355,7 +9405,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-11-29",
-          "pushedAt": "2026-11-29"
+          "pushedAt": "2026-12-07"
         },
         {
           "name": "furuhashilab/Hachathon_Oct_RenseiInoue",
@@ -12184,9 +12234,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 279,
+        "commits": 281,
         "issues": 45,
-        "pullRequests": 23,
+        "pullRequests": 24,
         "reviews": 0
       },
       "monthly": [
@@ -12732,14 +12782,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 15,
+          "commits": 17,
           "issues": 0,
-          "pullRequests": 4,
+          "pullRequests": 5,
           "reviews": 0,
           "repos": [
             {
               "name": "usakooon/gci-learning-portfolio",
-              "count": 15
+              "count": 17
             }
           ]
         }
@@ -13064,6 +13114,10 @@
         {
           "date": "2026-12-05",
           "count": 7
+        },
+        {
+          "date": "2026-12-07",
+          "count": 3
         }
       ],
       "topRepositories": [
@@ -13076,12 +13130,12 @@
           "count": 35
         },
         {
-          "name": "usakooon/theta_3dgs_Sagamihara",
+          "name": "usakooon/gci-learning-portfolio",
           "count": 19
         },
         {
-          "name": "usakooon/gci-learning-portfolio",
-          "count": 17
+          "name": "usakooon/theta_3dgs_Sagamihara",
+          "count": 19
         },
         {
           "name": "furuhashilab/2026gsc2_HinakoTerado",
@@ -13115,7 +13169,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-05"
+          "pushedAt": "2026-12-07"
         },
         {
           "name": "usakooon/research-portfolio",
@@ -13363,8 +13417,8 @@
       "login": "Akira-Motoyoshi",
       "name": "AKIRA",
       "totals": {
-        "commits": 410,
-        "issues": 10,
+        "commits": 211,
+        "issues": 8,
         "pullRequests": 4,
         "reviews": 0
       },
@@ -13608,15 +13662,11 @@
         },
         {
           "month": "2025-09",
-          "commits": 7,
-          "issues": 2,
+          "commits": 2,
+          "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
-            {
-              "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-              "count": 5
-            },
             {
               "name": "furuhashilab/2025gsc-AkiraMotoyoshi",
               "count": 2
@@ -13638,15 +13688,11 @@
         },
         {
           "month": "2025-11",
-          "commits": 33,
+          "commits": 6,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
-            {
-              "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-              "count": 27
-            },
             {
               "name": "Akira-Motoyoshi/Miyagase-animal-sign-map",
               "count": 4
@@ -13659,7 +13705,7 @@
         },
         {
           "month": "2025-12",
-          "commits": 22,
+          "commits": 21,
           "issues": 2,
           "pullRequests": 0,
           "reviews": 0,
@@ -13673,10 +13719,6 @@
               "count": 8
             },
             {
-              "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-              "count": 1
-            },
-            {
               "name": "Akira-Motoyoshi/AIEditingMovie",
               "count": 1
             }
@@ -13684,15 +13726,11 @@
         },
         {
           "month": "2026-01",
-          "commits": 94,
+          "commits": 12,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
-            {
-              "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-              "count": 82
-            },
             {
               "name": "furuhashilab/MtBUKO3D4capsule",
               "count": 10
@@ -13705,15 +13743,11 @@
         },
         {
           "month": "2026-02",
-          "commits": 94,
+          "commits": 14,
           "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
-            {
-              "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-              "count": 80
-            },
             {
               "name": "furuhashilab/2025gsc-AkiraMotoyoshi",
               "count": 14
@@ -13743,16 +13777,11 @@
         },
         {
           "month": "2026-05",
-          "commits": 4,
+          "commits": 0,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": [
-            {
-              "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-              "count": 4
-            }
-          ]
+          "repos": []
         },
         {
           "month": "2026-06",
@@ -13915,11 +13944,7 @@
         },
         {
           "date": "2025-09-20",
-          "count": 9
-        },
-        {
-          "date": "2025-09-21",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2025-10-03",
@@ -13930,28 +13955,12 @@
           "count": 5
         },
         {
-          "date": "2025-11-24",
-          "count": 1
-        },
-        {
-          "date": "2025-11-25",
-          "count": 18
-        },
-        {
-          "date": "2025-11-29",
-          "count": 8
-        },
-        {
           "date": "2025-11-30",
           "count": 2
         },
         {
           "date": "2025-12-01",
           "count": 2
-        },
-        {
-          "date": "2025-12-06",
-          "count": 1
         },
         {
           "date": "2025-12-07",
@@ -13978,20 +13987,8 @@
           "count": 10
         },
         {
-          "date": "2026-01-31",
-          "count": 9
-        },
-        {
-          "date": "2026-02-01",
-          "count": 146
-        },
-        {
-          "date": "2026-02-06",
-          "count": 3
-        },
-        {
           "date": "2026-02-07",
-          "count": 7
+          "count": 3
         },
         {
           "date": "2026-02-10",
@@ -14003,7 +14000,7 @@
         },
         {
           "date": "2026-05-25",
-          "count": 5
+          "count": 1
         },
         {
           "date": "2026-06-16",
@@ -14128,10 +14125,6 @@
       ],
       "topRepositories": [
         {
-          "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-          "count": 126
-        },
-        {
           "name": "Akira-Motoyoshi/hakathon-idea",
           "count": 35
         },
@@ -14152,11 +14145,11 @@
           "count": 14
         },
         {
-          "name": "Akira-Motoyoshi/ai-super-memory",
+          "name": "Akira-Motoyoshi/FinancialSummary",
           "count": 13
         },
         {
-          "name": "Akira-Motoyoshi/FinancialSummary",
+          "name": "Akira-Motoyoshi/ai-super-memory",
           "count": 13
         },
         {
@@ -14165,6 +14158,10 @@
         },
         {
           "name": "furuhashilab/MtBUKO3D4capsule",
+          "count": 10
+        },
+        {
+          "name": "furuhashilab/2026gsc_AkiraMotoyoshi",
           "count": 10
         }
       ],
@@ -14312,14 +14309,6 @@
           "forks": 0,
           "createdAt": "2026-06-17",
           "pushedAt": "2026-06-17"
-        },
-        {
-          "name": "Akira-Motoyoshi/2025gsc-AkiraMotoyoshi",
-          "isFork": false,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2025-09-20",
-          "pushedAt": "2026-05-25"
         },
         {
           "name": "Akira-Motoyoshi/andrej-karpathy-skills",
@@ -16899,6 +16888,10 @@
         {
           "date": "2026-11-27",
           "count": 1
+        },
+        {
+          "date": "2026-12-07",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -16944,6 +16937,14 @@
         }
       ],
       "repos": [
+        {
+          "name": "mapbytomoya/furuhashilab-drone-territory-sandbox",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-07",
+          "pushedAt": "2026-12-08"
+        },
         {
           "name": "mapbytomoya/bebe-momo",
           "isFork": false,
@@ -17020,7 +17021,7 @@
           "name": "furuhashilab/furuhashilab-drone-territory-sandbox",
           "isFork": false,
           "stars": 0,
-          "forks": 0,
+          "forks": 1,
           "createdAt": "2026-10-17",
           "pushedAt": "2026-12-01"
         },
@@ -19918,7 +19919,7 @@
       "login": "miwamiwa-76",
       "name": null,
       "totals": {
-        "commits": 37,
+        "commits": 38,
         "issues": 3,
         "pullRequests": 0,
         "reviews": 0
@@ -20293,11 +20294,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 1,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/2026gsc_MiwaYonekubo",
+              "count": 1
+            }
+          ]
         }
       ],
       "daily": [
@@ -20336,12 +20342,16 @@
         {
           "date": "2026-11-10",
           "count": 5
+        },
+        {
+          "date": "2026-12-08",
+          "count": 1
         }
       ],
       "topRepositories": [
         {
           "name": "furuhashilab/2026gsc_MiwaYonekubo",
-          "count": 36
+          "count": 37
         },
         {
           "name": "furuhashilab/Hackathon_Oct_MiwaYonekubo",
@@ -20371,7 +20381,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-03",
-          "pushedAt": "2026-11-10"
+          "pushedAt": "2026-12-07"
         }
       ]
     },
