@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T01:11:24.692Z",
+  "generated_at": "2026-12-10T05:31:26.723Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,8 +33,8 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1741,
-        "issues": 402,
+        "commits": 1745,
+        "issues": 404,
         "pullRequests": 72,
         "reviews": 0
       },
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 85,
-          "issues": 3,
+          "commits": 89,
+          "issues": 5,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 66
+              "count": 70
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3144,13 +3144,17 @@
         },
         {
           "date": "2026-12-09",
-          "count": 5
+          "count": 7
+        },
+        {
+          "date": "2026-12-10",
+          "count": 4
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 178
+          "count": 182
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3196,6 +3200,14 @@
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
+          "pushedAt": "2026-12-10"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
           "pushedAt": "2026-12-09"
         },
         {
@@ -3212,14 +3224,6 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-08"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
           "pushedAt": "2026-12-08"
         },
         {
@@ -12250,9 +12254,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 284,
+        "commits": 288,
         "issues": 45,
-        "pullRequests": 25,
+        "pullRequests": 26,
         "reviews": 0
       },
       "monthly": [
@@ -12798,14 +12802,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 20,
+          "commits": 24,
           "issues": 0,
-          "pullRequests": 6,
+          "pullRequests": 7,
           "reviews": 0,
           "repos": [
             {
               "name": "usakooon/gci-learning-portfolio",
-              "count": 20
+              "count": 24
             }
           ]
         }
@@ -13138,6 +13142,10 @@
         {
           "date": "2026-12-08",
           "count": 4
+        },
+        {
+          "date": "2026-12-10",
+          "count": 5
         }
       ],
       "topRepositories": [
@@ -13151,7 +13159,7 @@
         },
         {
           "name": "usakooon/gci-learning-portfolio",
-          "count": 22
+          "count": 26
         },
         {
           "name": "usakooon/theta_3dgs_Sagamihara",
@@ -13189,7 +13197,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-08"
+          "pushedAt": "2026-12-10"
         },
         {
           "name": "usakooon/research-portfolio",
@@ -15502,6 +15510,10 @@
         {
           "date": "2026-12-01",
           "count": 4
+        },
+        {
+          "date": "2026-12-10",
+          "count": 5
         }
       ],
       "topRepositories": [
@@ -15547,6 +15559,46 @@
         }
       ],
       "repos": [
+        {
+          "name": "0319-2004/ruflo",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-10",
+          "pushedAt": "2026-12-10"
+        },
+        {
+          "name": "0319-2004/hindsight",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-10",
+          "pushedAt": "2026-12-10"
+        },
+        {
+          "name": "0319-2004/sellbird",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-10",
+          "pushedAt": "2026-12-09"
+        },
+        {
+          "name": "0319-2004/Decepticon",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-10",
+          "pushedAt": "2026-12-09"
+        },
+        {
+          "name": "0319-2004/locally-uncensored",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-10",
+          "pushedAt": "2026-12-09"
+        },
         {
           "name": "0319-2004/orca",
           "isFork": true,
@@ -16306,46 +16358,6 @@
           "forks": 0,
           "createdAt": "2024-08-29",
           "pushedAt": "2023-03-30"
-        },
-        {
-          "name": "0319-2004/logos4gsc",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2024-07-04",
-          "pushedAt": "2023-03-02"
-        },
-        {
-          "name": "0319-2004/AEDmap",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2024-07-04",
-          "pushedAt": "2022-12-22"
-        },
-        {
-          "name": "0319-2004/S1_ARD",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2026-07-15",
-          "pushedAt": "2022-01-18"
-        },
-        {
-          "name": "0319-2004/spectacle",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2024-09-06",
-          "pushedAt": "2022-01-15"
-        },
-        {
-          "name": "0319-2004/RBAC-SC",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2025-09-15",
-          "pushedAt": "2021-08-26"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_RitoYamasaki",
