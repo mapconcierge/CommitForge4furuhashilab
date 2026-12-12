@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:28:54.789Z",
+  "generated_at": "2026-12-12T07:24:36.572Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,7 +33,7 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1752,
+        "commits": 1754,
         "issues": 405,
         "pullRequests": 72,
         "reviews": 0
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 96,
+          "commits": 98,
           "issues": 6,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 77
+              "count": 79
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3152,13 +3152,17 @@
         },
         {
           "date": "2026-12-11",
+          "count": 2
+        },
+        {
+          "date": "2026-12-12",
           "count": 1
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 189
+          "count": 191
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3204,15 +3208,7 @@
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-10"
-        },
-        {
-          "name": "mapconcierge/MediumArchive4furuhashilab",
-          "isFork": false,
-          "stars": 0,
-          "forks": 1,
-          "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-10"
+          "pushedAt": "2026-12-11"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3220,6 +3216,14 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-11"
+        },
+        {
+          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "isFork": false,
+          "stars": 0,
+          "forks": 1,
+          "createdAt": "2026-08-16",
           "pushedAt": "2026-12-10"
         },
         {
