@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T05:50:08.502Z",
+  "generated_at": "2026-12-14T05:27:58.484Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -25,7 +25,7 @@
     {
       "org": "furuhashilab",
       "repoCount": 169,
-      "attributedCount": 110
+      "attributedCount": 109
     }
   ],
   "members": [
@@ -3162,7 +3162,7 @@
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 191
+          "count": 192
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3203,28 +3203,12 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/ace-music-v1-flash",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2026-12-12",
-          "pushedAt": "2026-12-12"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-12"
-        },
-        {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
           "stars": 19,
           "forks": 1,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-11"
+          "pushedAt": "2026-12-14"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
@@ -3232,7 +3216,23 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-10"
+          "pushedAt": "2026-12-13"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-13"
+        },
+        {
+          "name": "mapconcierge/ace-music-v1-flash",
+          "isFork": true,
+          "stars": 1,
+          "forks": 0,
+          "createdAt": "2026-12-12",
+          "pushedAt": "2026-12-12"
         },
         {
           "name": "mapconcierge/NANKAcounter",
@@ -7572,14 +7572,6 @@
           "forks": 0,
           "createdAt": "2025-07-09",
           "pushedAt": "2025-07-09"
-        },
-        {
-          "name": "furuhashilab/YokozeGacha_Flowerpot",
-          "isFork": false,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2026-12-07",
-          "pushedAt": "2026-12-13"
         },
         {
           "name": "furuhashilab/gyoda-kakikomi-map",
@@ -12266,9 +12258,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 288,
+        "commits": 290,
         "issues": 45,
-        "pullRequests": 26,
+        "pullRequests": 27,
         "reviews": 0
       },
       "monthly": [
@@ -12814,14 +12806,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 24,
+          "commits": 26,
           "issues": 0,
-          "pullRequests": 7,
+          "pullRequests": 8,
           "reviews": 0,
           "repos": [
             {
               "name": "usakooon/gci-learning-portfolio",
-              "count": 24
+              "count": 26
             }
           ]
         }
@@ -13158,6 +13150,10 @@
         {
           "date": "2026-12-10",
           "count": 5
+        },
+        {
+          "date": "2026-12-14",
+          "count": 3
         }
       ],
       "topRepositories": [
@@ -13171,7 +13167,7 @@
         },
         {
           "name": "usakooon/gci-learning-portfolio",
-          "count": 26
+          "count": 28
         },
         {
           "name": "usakooon/theta_3dgs_Sagamihara",
@@ -13209,7 +13205,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-10"
+          "pushedAt": "2026-12-14"
         },
         {
           "name": "usakooon/research-portfolio",
@@ -13457,9 +13453,9 @@
       "login": "Akira-Motoyoshi",
       "name": "AKIRA",
       "totals": {
-        "commits": 212,
+        "commits": 215,
         "issues": 8,
-        "pullRequests": 6,
+        "pullRequests": 7,
         "reviews": 0
       },
       "monthly": [
@@ -13950,11 +13946,15 @@
         },
         {
           "month": "2026-12",
-          "commits": 1,
+          "commits": 4,
           "issues": 0,
-          "pullRequests": 2,
+          "pullRequests": 3,
           "reviews": 0,
           "repos": [
+            {
+              "name": "furuhashilab/YokozeGacha_Flowerpot",
+              "count": 3
+            },
             {
               "name": "Akira-Motoyoshi/local-fish-voice",
               "count": 1
@@ -14173,7 +14173,7 @@
         },
         {
           "date": "2026-12-13",
-          "count": 1
+          "count": 5
         }
       ],
       "topRepositories": [
@@ -14198,11 +14198,11 @@
           "count": 14
         },
         {
-          "name": "Akira-Motoyoshi/FinancialSummary",
+          "name": "Akira-Motoyoshi/ai-super-memory",
           "count": 13
         },
         {
-          "name": "Akira-Motoyoshi/ai-super-memory",
+          "name": "Akira-Motoyoshi/FinancialSummary",
           "count": 13
         },
         {
