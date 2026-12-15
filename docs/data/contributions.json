@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T05:27:58.484Z",
+  "generated_at": "2026-12-15T11:52:00.872Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,7 +33,7 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1754,
+        "commits": 1755,
         "issues": 405,
         "pullRequests": 72,
         "reviews": 0
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 98,
+          "commits": 99,
           "issues": 6,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 79
+              "count": 80
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3157,6 +3157,10 @@
         {
           "date": "2026-12-12",
           "count": 2
+        },
+        {
+          "date": "2026-12-14",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -3203,20 +3207,12 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/KMLEarthPro",
-          "isFork": false,
-          "stars": 19,
-          "forks": 1,
-          "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-14"
-        },
-        {
           "name": "mapconcierge/MediumArchive4furuhashilab",
           "isFork": false,
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-13"
+          "pushedAt": "2026-12-14"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3224,7 +3220,15 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-13"
+          "pushedAt": "2026-12-14"
+        },
+        {
+          "name": "mapconcierge/KMLEarthPro",
+          "isFork": false,
+          "stars": 21,
+          "forks": 1,
+          "createdAt": "2026-09-15",
+          "pushedAt": "2026-12-14"
         },
         {
           "name": "mapconcierge/ace-music-v1-flash",
@@ -10622,9 +10626,9 @@
       "login": "yudai1206",
       "name": null,
       "totals": {
-        "commits": 245,
+        "commits": 247,
         "issues": 16,
-        "pullRequests": 49,
+        "pullRequests": 56,
         "reviews": 1
       },
       "monthly": [
@@ -11153,14 +11157,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 28,
+          "commits": 30,
           "issues": 2,
-          "pullRequests": 11,
+          "pullRequests": 18,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/2026gsc_YudaiKato",
-              "count": 16
+              "count": 18
             },
             {
               "name": "furuhashilab/Yokozeweb",
@@ -11445,12 +11449,16 @@
         {
           "date": "2026-12-10",
           "count": 5
+        },
+        {
+          "date": "2026-12-15",
+          "count": 9
         }
       ],
       "topRepositories": [
         {
           "name": "furuhashilab/2026gsc_YudaiKato",
-          "count": 71
+          "count": 73
         },
         {
           "name": "furuhashilab/2025gsc_YudaiKato",
@@ -11712,7 +11720,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-12-10"
+          "pushedAt": "2026-12-15"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
@@ -13453,9 +13461,9 @@
       "login": "Akira-Motoyoshi",
       "name": "AKIRA",
       "totals": {
-        "commits": 215,
+        "commits": 218,
         "issues": 8,
-        "pullRequests": 7,
+        "pullRequests": 8,
         "reviews": 0
       },
       "monthly": [
@@ -13946,14 +13954,18 @@
         },
         {
           "month": "2026-12",
-          "commits": 4,
+          "commits": 7,
           "issues": 0,
-          "pullRequests": 3,
+          "pullRequests": 4,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/YokozeGacha_Flowerpot",
-              "count": 3
+              "count": 4
+            },
+            {
+              "name": "Akira-Motoyoshi/goodnotes",
+              "count": 2
             },
             {
               "name": "Akira-Motoyoshi/local-fish-voice",
@@ -14174,6 +14186,14 @@
         {
           "date": "2026-12-13",
           "count": 5
+        },
+        {
+          "date": "2026-12-14",
+          "count": 3
+        },
+        {
+          "date": "2026-12-15",
+          "count": 2
         }
       ],
       "topRepositories": [
@@ -14219,6 +14239,14 @@
         }
       ],
       "repos": [
+        {
+          "name": "Akira-Motoyoshi/goodnotes",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-14",
+          "pushedAt": "2026-12-14"
+        },
         {
           "name": "Akira-Motoyoshi/local-fish-voice",
           "isFork": false,
@@ -17552,7 +17580,7 @@
       "login": "MinatoTanabe",
       "name": null,
       "totals": {
-        "commits": 35,
+        "commits": 49,
         "issues": 6,
         "pullRequests": 0,
         "reviews": 0
@@ -17936,11 +17964,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 14,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "MinatoTanabe/Hakkathon_2026Dec_MinatoTanabe",
+              "count": 14
+            }
+          ]
         }
       ],
       "daily": [
@@ -17971,9 +18004,17 @@
         {
           "date": "2026-11-10",
           "count": 4
+        },
+        {
+          "date": "2026-12-15",
+          "count": 15
         }
       ],
       "topRepositories": [
+        {
+          "name": "MinatoTanabe/Hakkathon_2026Dec_MinatoTanabe",
+          "count": 14
+        },
         {
           "name": "MinatoTanabe/Zemiron_2026gsc_MinatoTanabe",
           "count": 13
@@ -17996,6 +18037,14 @@
         }
       ],
       "repos": [
+        {
+          "name": "MinatoTanabe/Hakkathon_2026Dec_MinatoTanabe",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-15",
+          "pushedAt": "2026-12-15"
+        },
         {
           "name": "MinatoTanabe/Zemiron_2026gsc_MinatoTanabe",
           "isFork": false,
