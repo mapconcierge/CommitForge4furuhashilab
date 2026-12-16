@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:17:48.291Z",
+  "generated_at": "2026-12-16T22:30:26.852Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -3216,7 +3216,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-15"
+          "pushedAt": "2026-12-16"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3224,7 +3224,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-15"
+          "pushedAt": "2026-12-16"
         },
         {
           "name": "mapconcierge/KMLEarthPro",
@@ -13469,8 +13469,8 @@
       "login": "Akira-Motoyoshi",
       "name": "AKIRA",
       "totals": {
-        "commits": 218,
-        "issues": 8,
+        "commits": 219,
+        "issues": 9,
         "pullRequests": 8,
         "reviews": 0
       },
@@ -13962,14 +13962,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 7,
-          "issues": 0,
+          "commits": 8,
+          "issues": 1,
           "pullRequests": 4,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/YokozeGacha_Flowerpot",
-              "count": 4
+              "count": 5
             },
             {
               "name": "Akira-Motoyoshi/goodnotes",
@@ -14201,6 +14201,10 @@
         },
         {
           "date": "2026-12-15",
+          "count": 2
+        },
+        {
+          "date": "2026-12-16",
           "count": 2
         }
       ],
