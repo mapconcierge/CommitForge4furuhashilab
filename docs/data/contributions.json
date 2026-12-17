@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:30:26.852Z",
+  "generated_at": "2026-12-17T19:32:35.169Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1755,
+        "commits": 1762,
         "issues": 405,
-        "pullRequests": 72,
+        "pullRequests": 75,
         "reviews": 0
       },
       "monthly": [
@@ -1497,9 +1497,9 @@
         },
         {
           "month": "2026-12",
-          "commits": 99,
+          "commits": 106,
           "issues": 6,
-          "pullRequests": 0,
+          "pullRequests": 3,
           "reviews": 0,
           "repos": [
             {
@@ -1509,6 +1509,10 @@
             {
               "name": "mapconcierge/MapboxStudio4styling",
               "count": 17
+            },
+            {
+              "name": "mapconcierge/aomaly2026basic",
+              "count": 7
             },
             {
               "name": "mapconcierge/NANKAcounter",
@@ -3165,6 +3169,10 @@
         {
           "date": "2026-12-15",
           "count": 1
+        },
+        {
+          "date": "2026-12-17",
+          "count": 11
         }
       ],
       "topRepositories": [
@@ -3211,12 +3219,12 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "name": "mapconcierge/aomaly2026basic",
           "isFork": false,
           "stars": 0,
-          "forks": 1,
-          "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-16"
+          "forks": 0,
+          "createdAt": "2026-12-17",
+          "pushedAt": "2026-12-17"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3224,6 +3232,14 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-16"
+        },
+        {
+          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "isFork": false,
+          "stars": 0,
+          "forks": 1,
+          "createdAt": "2026-08-16",
           "pushedAt": "2026-12-16"
         },
         {
@@ -4800,14 +4816,6 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2018-11-29",
-          "pushedAt": "2018-11-13"
-        },
-        {
-          "name": "mapconcierge/compass",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2018-11-13",
           "pushedAt": "2018-11-13"
         },
         {
@@ -12270,9 +12278,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 292,
+        "commits": 301,
         "issues": 45,
-        "pullRequests": 28,
+        "pullRequests": 30,
         "reviews": 0
       },
       "monthly": [
@@ -12818,14 +12826,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 28,
+          "commits": 37,
           "issues": 0,
-          "pullRequests": 9,
+          "pullRequests": 11,
           "reviews": 0,
           "repos": [
             {
               "name": "usakooon/gci-learning-portfolio",
-              "count": 28
+              "count": 37
             }
           ]
         }
@@ -13170,9 +13178,17 @@
         {
           "date": "2026-12-16",
           "count": 3
+        },
+        {
+          "date": "2026-12-17",
+          "count": 11
         }
       ],
       "topRepositories": [
+        {
+          "name": "usakooon/gci-learning-portfolio",
+          "count": 39
+        },
         {
           "name": "furuhashilab/2025GSC-Hinako-Terado",
           "count": 38
@@ -13180,10 +13196,6 @@
         {
           "name": "usakooon/ChurchOrientationAngle_webpages",
           "count": 35
-        },
-        {
-          "name": "usakooon/gci-learning-portfolio",
-          "count": 30
         },
         {
           "name": "usakooon/theta_3dgs_Sagamihara",
@@ -13221,7 +13233,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-16"
+          "pushedAt": "2026-12-17"
         },
         {
           "name": "usakooon/research-portfolio",
@@ -13469,7 +13481,7 @@
       "login": "Akira-Motoyoshi",
       "name": "AKIRA",
       "totals": {
-        "commits": 219,
+        "commits": 220,
         "issues": 9,
         "pullRequests": 8,
         "reviews": 0
@@ -13962,14 +13974,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 8,
+          "commits": 9,
           "issues": 1,
           "pullRequests": 4,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/YokozeGacha_Flowerpot",
-              "count": 5
+              "count": 6
             },
             {
               "name": "Akira-Motoyoshi/goodnotes",
@@ -14206,6 +14218,10 @@
         {
           "date": "2026-12-16",
           "count": 2
+        },
+        {
+          "date": "2026-12-17",
+          "count": 1
         }
       ],
       "topRepositories": [
