@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:32:35.169Z",
+  "generated_at": "2026-12-18T19:31:54.708Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1762,
+        "commits": 1767,
         "issues": 405,
-        "pullRequests": 75,
+        "pullRequests": 77,
         "reviews": 0
       },
       "monthly": [
@@ -1497,9 +1497,9 @@
         },
         {
           "month": "2026-12",
-          "commits": 106,
+          "commits": 111,
           "issues": 6,
-          "pullRequests": 3,
+          "pullRequests": 5,
           "reviews": 0,
           "repos": [
             {
@@ -1512,7 +1512,7 @@
             },
             {
               "name": "mapconcierge/aomaly2026basic",
-              "count": 7
+              "count": 12
             },
             {
               "name": "mapconcierge/NANKAcounter",
@@ -3173,6 +3173,10 @@
         {
           "date": "2026-12-17",
           "count": 11
+        },
+        {
+          "date": "2026-12-18",
+          "count": 7
         }
       ],
       "topRepositories": [
@@ -3232,7 +3236,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-16"
+          "pushedAt": "2026-12-17"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
