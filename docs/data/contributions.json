@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:31:54.708Z",
+  "generated_at": "2026-12-19T19:00:10.502Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -24,8 +24,8 @@
   "organization_summary": [
     {
       "org": "furuhashilab",
-      "repoCount": 169,
-      "attributedCount": 109
+      "repoCount": 170,
+      "attributedCount": 110
     }
   ],
   "members": [
@@ -3223,19 +3223,19 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/aomaly2026basic",
-          "isFork": false,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2026-12-17",
-          "pushedAt": "2026-12-17"
-        },
-        {
           "name": "mapconcierge/CommitForge4furuhashilab",
           "isFork": false,
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-18"
+        },
+        {
+          "name": "mapconcierge/aomaly2026basic",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-17",
           "pushedAt": "2026-12-17"
         },
         {
@@ -10052,9 +10052,9 @@
       "login": "Fuka-Okamura",
       "name": "Fuka",
       "totals": {
-        "commits": 122,
+        "commits": 126,
         "issues": 6,
-        "pullRequests": 4,
+        "pullRequests": 6,
         "reviews": 0
       },
       "monthly": [
@@ -10472,11 +10472,20 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 4,
           "issues": 0,
-          "pullRequests": 0,
+          "pullRequests": 2,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/Hackathon_Nov_FukaOkamura",
+              "count": 2
+            },
+            {
+              "name": "furuhashilab/Hackathon_Oct_FukaOkamura",
+              "count": 2
+            }
+          ]
         }
       ],
       "daily": [
@@ -10571,6 +10580,10 @@
         {
           "date": "2026-11-10",
           "count": 1
+        },
+        {
+          "date": "2026-12-19",
+          "count": 6
         }
       ],
       "topRepositories": [
@@ -10592,11 +10605,15 @@
         },
         {
           "name": "furuhashilab/Hackathon_Oct_FukaOkamura",
-          "count": 11
+          "count": 13
         },
         {
           "name": "furuhashilab/geogacha2026",
           "count": 4
+        },
+        {
+          "name": "furuhashilab/Hackathon_Nov_FukaOkamura",
+          "count": 2
         },
         {
           "name": "furuhashilab/GeoExhibition2025",
@@ -10613,12 +10630,20 @@
           "pushedAt": "2024-04-11"
         },
         {
+          "name": "furuhashilab/Hackathon_Nov_FukaOkamura",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-19",
+          "pushedAt": "2026-12-19"
+        },
+        {
           "name": "furuhashilab/Hackathon_Oct_FukaOkamura",
           "isFork": false,
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-10-06",
-          "pushedAt": "2026-10-12"
+          "pushedAt": "2026-12-19"
         },
         {
           "name": "furuhashilab/2026gsc_FukaOkamura",
@@ -15590,6 +15615,10 @@
         {
           "date": "2026-12-10",
           "count": 5
+        },
+        {
+          "date": "2026-12-19",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -15635,6 +15664,14 @@
         }
       ],
       "repos": [
+        {
+          "name": "0319-2004/rattle",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-19",
+          "pushedAt": "2026-12-17"
+        },
         {
           "name": "0319-2004/ruflo",
           "isFork": true,
@@ -16434,6 +16471,54 @@
           "forks": 0,
           "createdAt": "2024-08-29",
           "pushedAt": "2023-03-30"
+        },
+        {
+          "name": "0319-2004/logos4gsc",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2024-07-04",
+          "pushedAt": "2023-03-02"
+        },
+        {
+          "name": "0319-2004/AEDmap",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2024-07-04",
+          "pushedAt": "2022-12-22"
+        },
+        {
+          "name": "0319-2004/S1_ARD",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-07-15",
+          "pushedAt": "2022-01-18"
+        },
+        {
+          "name": "0319-2004/spectacle",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2024-09-06",
+          "pushedAt": "2022-01-15"
+        },
+        {
+          "name": "0319-2004/RBAC-SC",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2025-09-15",
+          "pushedAt": "2021-08-26"
+        },
+        {
+          "name": "0319-2004/HowToMakeFreeCulture",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2024-07-04",
+          "pushedAt": "2015-07-16"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_RitoYamasaki",
