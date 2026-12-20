@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:00:10.502Z",
+  "generated_at": "2026-12-20T19:06:22.358Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -24,8 +24,8 @@
   "organization_summary": [
     {
       "org": "furuhashilab",
-      "repoCount": 170,
-      "attributedCount": 110
+      "repoCount": 173,
+      "attributedCount": 112
     }
   ],
   "members": [
@@ -3228,7 +3228,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-18"
+          "pushedAt": "2026-12-19"
         },
         {
           "name": "mapconcierge/aomaly2026basic",
@@ -9477,7 +9477,7 @@
       "login": "chihana-0421",
       "name": null,
       "totals": {
-        "commits": 117,
+        "commits": 118,
         "issues": 9,
         "pullRequests": 0,
         "reviews": 0
@@ -9890,11 +9890,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 1,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/Hackathon_Dec_Chihanausui",
+              "count": 1
+            }
+          ]
         }
       ],
       "daily": [
@@ -9981,6 +9986,10 @@
         {
           "date": "2026-11-08",
           "count": 9
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -10011,6 +10020,10 @@
         {
           "name": "furuhashilab/geogacha2026",
           "count": 2
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_Chihanausui",
+          "count": 1
         }
       ],
       "repos": [
@@ -10021,6 +10034,14 @@
           "forks": 0,
           "createdAt": "2025-09-20",
           "pushedAt": "2025-09-20"
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_Chihanausui",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-20",
+          "pushedAt": "2026-12-20"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_ChihanaUsui",
@@ -10052,9 +10073,9 @@
       "login": "Fuka-Okamura",
       "name": "Fuka",
       "totals": {
-        "commits": 126,
+        "commits": 129,
         "issues": 6,
-        "pullRequests": 6,
+        "pullRequests": 8,
         "reviews": 0
       },
       "monthly": [
@@ -10472,18 +10493,18 @@
         },
         {
           "month": "2026-12",
-          "commits": 4,
+          "commits": 7,
           "issues": 0,
-          "pullRequests": 2,
+          "pullRequests": 4,
           "reviews": 0,
           "repos": [
             {
-              "name": "furuhashilab/Hackathon_Nov_FukaOkamura",
-              "count": 2
+              "name": "furuhashilab/Hackathon_Dec_FukaOkamura",
+              "count": 4
             },
             {
               "name": "furuhashilab/Hackathon_Oct_FukaOkamura",
-              "count": 2
+              "count": 3
             }
           ]
         }
@@ -10584,6 +10605,10 @@
         {
           "date": "2026-12-19",
           "count": 6
+        },
+        {
+          "date": "2026-12-20",
+          "count": 5
         }
       ],
       "topRepositories": [
@@ -10605,15 +10630,15 @@
         },
         {
           "name": "furuhashilab/Hackathon_Oct_FukaOkamura",
-          "count": 13
+          "count": 14
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_FukaOkamura",
+          "count": 4
         },
         {
           "name": "furuhashilab/geogacha2026",
           "count": 4
-        },
-        {
-          "name": "furuhashilab/Hackathon_Nov_FukaOkamura",
-          "count": 2
         },
         {
           "name": "furuhashilab/GeoExhibition2025",
@@ -10630,12 +10655,12 @@
           "pushedAt": "2024-04-11"
         },
         {
-          "name": "furuhashilab/Hackathon_Nov_FukaOkamura",
+          "name": "furuhashilab/Hackathon_Dec_FukaOkamura",
           "isFork": false,
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-19",
-          "pushedAt": "2026-12-19"
+          "pushedAt": "2026-12-20"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_FukaOkamura",
@@ -10643,7 +10668,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-10-06",
-          "pushedAt": "2026-12-19"
+          "pushedAt": "2026-12-20"
         },
         {
           "name": "furuhashilab/2026gsc_FukaOkamura",
@@ -10667,9 +10692,9 @@
       "login": "yudai1206",
       "name": null,
       "totals": {
-        "commits": 247,
-        "issues": 16,
-        "pullRequests": 56,
+        "commits": 268,
+        "issues": 17,
+        "pullRequests": 58,
         "reviews": 1
       },
       "monthly": [
@@ -11198,11 +11223,15 @@
         },
         {
           "month": "2026-12",
-          "commits": 30,
-          "issues": 2,
-          "pullRequests": 18,
+          "commits": 51,
+          "issues": 3,
+          "pullRequests": 20,
           "reviews": 0,
           "repos": [
+            {
+              "name": "furuhashilab/Hackathon_Dec_YudaiKato",
+              "count": 21
+            },
             {
               "name": "furuhashilab/2026gsc_YudaiKato",
               "count": 18
@@ -11494,6 +11523,10 @@
         {
           "date": "2026-12-15",
           "count": 9
+        },
+        {
+          "date": "2026-12-20",
+          "count": 24
         }
       ],
       "topRepositories": [
@@ -11504,6 +11537,10 @@
         {
           "name": "furuhashilab/2025gsc_YudaiKato",
           "count": 47
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_YudaiKato",
+          "count": 21
         },
         {
           "name": "yudai1206/yudai1206",
@@ -11531,10 +11568,6 @@
         },
         {
           "name": "yudai1206/random-cat",
-          "count": 6
-        },
-        {
-          "name": "furuhashilab/Hackathon_Oct_YudaiKato",
           "count": 6
         }
       ],
@@ -11732,6 +11765,14 @@
           "pushedAt": "2023-02-09"
         },
         {
+          "name": "furuhashilab/Hackathon_Dec_YudaiKato",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-20",
+          "pushedAt": "2026-12-20"
+        },
+        {
           "name": "furuhashilab/Yokozeweb",
           "isFork": false,
           "stars": 0,
@@ -11761,7 +11802,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-12-15"
+          "pushedAt": "2026-12-20"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
@@ -18208,7 +18249,7 @@
       "login": "KousakuNakagawa",
       "name": null,
       "totals": {
-        "commits": 34,
+        "commits": 35,
         "issues": 5,
         "pullRequests": 0,
         "reviews": 0
@@ -18596,11 +18637,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 1,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/2026gsc_KousakuNakagawa",
+              "count": 1
+            }
+          ]
         }
       ],
       "daily": [
@@ -18631,6 +18677,10 @@
         {
           "date": "2026-11-10",
           "count": 3
+        },
+        {
+          "date": "2026-12-20",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -18640,7 +18690,7 @@
         },
         {
           "name": "furuhashilab/2026gsc_KousakuNakagawa",
-          "count": 11
+          "count": 12
         },
         {
           "name": "furuhashilab/Hackathon_Oct_KousakuNakagawa",
