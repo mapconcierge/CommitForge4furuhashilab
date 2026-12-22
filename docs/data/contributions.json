@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:24:24.503Z",
+  "generated_at": "2026-12-22T20:42:06.488Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -24,8 +24,8 @@
   "organization_summary": [
     {
       "org": "furuhashilab",
-      "repoCount": 183,
-      "attributedCount": 115
+      "repoCount": 186,
+      "attributedCount": 121
     }
   ],
   "members": [
@@ -3232,7 +3232,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-21"
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3240,7 +3240,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-20"
+          "pushedAt": "2026-12-21"
         },
         {
           "name": "mapconcierge/muse-inference",
@@ -5144,8 +5144,8 @@
       "login": "akidinosaurs",
       "name": "Aki Sato",
       "totals": {
-        "commits": 369,
-        "issues": 80,
+        "commits": 371,
+        "issues": 81,
         "pullRequests": 10,
         "reviews": 0
       },
@@ -5676,14 +5676,18 @@
         },
         {
           "month": "2026-12",
-          "commits": 3,
-          "issues": 0,
+          "commits": 5,
+          "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "akidinosaurs/urban-conversion-map",
               "count": 3
+            },
+            {
+              "name": "furuhashilab/YOKOZEatlas2026_morigawa_geochem-nickel_v1.0.0_AS",
+              "count": 2
             }
           ]
         }
@@ -5904,6 +5908,10 @@
         {
           "date": "2026-12-07",
           "count": 4
+        },
+        {
+          "date": "2026-12-22",
+          "count": 3
         }
       ],
       "topRepositories": [
@@ -6086,6 +6094,14 @@
           "pushedAt": "2023-07-12"
         },
         {
+          "name": "furuhashilab/YOKOZEatlas2026_morigawa_geochem-nickel_v1.0.0_AS",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-22",
+          "pushedAt": "2026-12-22"
+        },
+        {
           "name": "furuhashilab/2026gsc_AkiSato",
           "isFork": false,
           "stars": 0,
@@ -6163,7 +6179,7 @@
       "login": "mihirotakiwaza",
       "name": "mihiro takizawa",
       "totals": {
-        "commits": 211,
+        "commits": 219,
         "issues": 48,
         "pullRequests": 3,
         "reviews": 0
@@ -6580,11 +6596,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 8,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/yokoze-welfare-map",
+              "count": 8
+            }
+          ]
         }
       ],
       "daily": [
@@ -6707,6 +6728,10 @@
         {
           "date": "2026-12-21",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 8
         }
       ],
       "topRepositories": [
@@ -6729,6 +6754,10 @@
         {
           "name": "furuhashilab/Hackathon_Oct_MihiroTakizawa",
           "count": 13
+        },
+        {
+          "name": "furuhashilab/yokoze-welfare-map",
+          "count": 8
         },
         {
           "name": "mihirotakiwaza/mihirotakiwaza",
@@ -6821,6 +6850,14 @@
           "pushedAt": "2014-12-11"
         },
         {
+          "name": "furuhashilab/yokoze-welfare-map",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-21",
+          "pushedAt": "2026-12-22"
+        },
+        {
           "name": "furuhashilab/Hackathon_Oct_MihiroTakizawa",
           "isFork": false,
           "stars": 0,
@@ -6850,7 +6887,7 @@
       "login": "shocpsa",
       "name": "ShotaArakawa",
       "totals": {
-        "commits": 194,
+        "commits": 196,
         "issues": 25,
         "pullRequests": 0,
         "reviews": 0
@@ -7296,18 +7333,18 @@
         },
         {
           "month": "2026-12",
-          "commits": 10,
+          "commits": 12,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
-              "name": "furuhashilab/YokozeGacha_Flowerpot",
-              "count": 4
+              "name": "furuhashilab/Hackathon_Dec_ShotaArakawa",
+              "count": 5
             },
             {
-              "name": "furuhashilab/Hackathon_Dec_ShotaArakawa",
-              "count": 3
+              "name": "furuhashilab/YokozeGacha_Flowerpot",
+              "count": 4
             },
             {
               "name": "furuhashilab/2026gsc_ShotaArakawa",
@@ -7548,6 +7585,10 @@
         {
           "date": "2026-12-21",
           "count": 3
+        },
+        {
+          "date": "2026-12-22",
+          "count": 2
         }
       ],
       "topRepositories": [
@@ -7576,16 +7617,16 @@
           "count": 7
         },
         {
+          "name": "furuhashilab/Hackathon_Dec_ShotaArakawa",
+          "count": 5
+        },
+        {
           "name": "furuhashilab/KnowledgeDistillation2026",
           "count": 5
         },
         {
           "name": "furuhashilab/YokozeGacha_Flowerpot",
           "count": 4
-        },
-        {
-          "name": "furuhashilab/Hackathon_Dec_ShotaArakawa",
-          "count": 3
         },
         {
           "name": "furuhashilab/Nov_2025VF_hackathon",
@@ -7663,9 +7704,9 @@
       "login": "MoeAnjo",
       "name": null,
       "totals": {
-        "commits": 41,
+        "commits": 44,
         "issues": 9,
-        "pullRequests": 1,
+        "pullRequests": 2,
         "reviews": 0
       },
       "monthly": [
@@ -8067,11 +8108,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 3,
           "issues": 0,
-          "pullRequests": 1,
+          "pullRequests": 2,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/Hackathon_Dec_MoeAnjo",
+              "count": 3
+            }
+          ]
         }
       ],
       "daily": [
@@ -8141,7 +8187,11 @@
         },
         {
           "date": "2026-12-21",
-          "count": 1
+          "count": 2
+        },
+        {
+          "date": "2026-12-22",
+          "count": 3
         }
       ],
       "topRepositories": [
@@ -8164,6 +8214,10 @@
         {
           "name": "MoeAnjo/drone2025",
           "count": 4
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_MoeAnjo",
+          "count": 3
         },
         {
           "name": "furuhashilab/drone1_3dprinting_project",
@@ -8206,6 +8260,14 @@
           "forks": 0,
           "createdAt": "2025-10-24",
           "pushedAt": "2025-10-24"
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_MoeAnjo",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-21",
+          "pushedAt": "2026-12-21"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_MoeAnjo",
@@ -8927,7 +8989,7 @@
       "login": "21Rensei",
       "name": null,
       "totals": {
-        "commits": 71,
+        "commits": 78,
         "issues": 18,
         "pullRequests": 3,
         "reviews": 0
@@ -9330,11 +9392,15 @@
         },
         {
           "month": "2026-12",
-          "commits": 1,
+          "commits": 8,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
+            {
+              "name": "furuhashilab/Hackathon_Dec_RenseiInoue",
+              "count": 7
+            },
             {
               "name": "furuhashilab/2026youth2_Join_YouthMappers",
               "count": 1
@@ -9442,6 +9508,10 @@
         {
           "date": "2026-12-07",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 7
         }
       ],
       "topRepositories": [
@@ -9456,6 +9526,10 @@
         {
           "name": "furuhashilab/2025gsc_RenseiInoue",
           "count": 14
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_RenseiInoue",
+          "count": 7
         },
         {
           "name": "furuhashilab/2026youth2_Join_YouthMappers",
@@ -9478,6 +9552,14 @@
           "forks": 0,
           "createdAt": "2025-09-19",
           "pushedAt": "2025-09-19"
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_RenseiInoue",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-21",
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "furuhashilab/2026youth2_Join_YouthMappers",
@@ -9518,7 +9600,7 @@
       "name": null,
       "totals": {
         "commits": 118,
-        "issues": 9,
+        "issues": 10,
         "pullRequests": 0,
         "reviews": 0
       },
@@ -9931,7 +10013,7 @@
         {
           "month": "2026-12",
           "commits": 1,
-          "issues": 0,
+          "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
@@ -10030,6 +10112,10 @@
         {
           "date": "2026-12-20",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -10081,7 +10167,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-20",
-          "pushedAt": "2026-12-20"
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_ChihanaUsui",
@@ -10732,7 +10818,7 @@
       "login": "yudai1206",
       "name": null,
       "totals": {
-        "commits": 281,
+        "commits": 288,
         "issues": 17,
         "pullRequests": 58,
         "reviews": 1
@@ -11263,14 +11349,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 64,
+          "commits": 71,
           "issues": 3,
           "pullRequests": 20,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/Hackathon_Dec_YudaiKato",
-              "count": 34
+              "count": 39
             },
             {
               "name": "furuhashilab/2026gsc_YudaiKato",
@@ -11279,6 +11365,10 @@
             {
               "name": "furuhashilab/Yokozeweb",
               "count": 10
+            },
+            {
+              "name": "yudai1206/Hackathon_Dec_YudaiKato_New",
+              "count": 2
             },
             {
               "name": "furuhashilab/youthmappersAGUweb",
@@ -11571,6 +11661,10 @@
         {
           "date": "2026-12-21",
           "count": 13
+        },
+        {
+          "date": "2026-12-22",
+          "count": 8
         }
       ],
       "topRepositories": [
@@ -11584,7 +11678,7 @@
         },
         {
           "name": "furuhashilab/Hackathon_Dec_YudaiKato",
-          "count": 34
+          "count": 39
         },
         {
           "name": "yudai1206/yudai1206",
@@ -11616,6 +11710,14 @@
         }
       ],
       "repos": [
+        {
+          "name": "yudai1206/Hackathon_Dec_YudaiKato_New",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-22",
+          "pushedAt": "2026-12-22"
+        },
         {
           "name": "yudai1206/2026gsc_YudaiKato",
           "isFork": true,
@@ -11870,7 +11972,7 @@
       "login": "MiaKozaki",
       "name": null,
       "totals": {
-        "commits": 34,
+        "commits": 45,
         "issues": 6,
         "pullRequests": 0,
         "reviews": 0
@@ -12270,14 +12372,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 1,
+          "commits": 12,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "MiaKozaki/Hackathon_Dec_MiaKozaki",
-              "count": 1
+              "count": 12
             }
           ]
         }
@@ -12338,12 +12440,20 @@
         {
           "date": "2026-12-21",
           "count": 2
+        },
+        {
+          "date": "2026-12-22",
+          "count": 11
         }
       ],
       "topRepositories": [
         {
           "name": "furuhashilab/2025gsc_MiaKozaki",
           "count": 17
+        },
+        {
+          "name": "MiaKozaki/Hackathon_Dec_MiaKozaki",
+          "count": 12
         },
         {
           "name": "furuhashilab/2026gsc_MiaKozaki",
@@ -12360,10 +12470,6 @@
         {
           "name": "furuhashilab/geogacha2026",
           "count": 2
-        },
-        {
-          "name": "MiaKozaki/Hackathon_Dec_MiaKozaki",
-          "count": 1
         }
       ],
       "repos": [
@@ -14684,7 +14790,7 @@
       "login": "0319-2004",
       "name": "Rito Yamasaki",
       "totals": {
-        "commits": 328,
+        "commits": 330,
         "issues": 38,
         "pullRequests": 39,
         "reviews": 0
@@ -15202,11 +15308,16 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
+          "commits": 2,
           "issues": 0,
           "pullRequests": 2,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "furuhashilab/Hackathon_Dec_RitoYamasaki",
+              "count": 2
+            }
+          ]
         }
       ],
       "daily": [
@@ -15745,6 +15856,10 @@
         {
           "date": "2026-12-19",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 5
         }
       ],
       "topRepositories": [
@@ -16647,6 +16762,14 @@
           "pushedAt": "2015-07-16"
         },
         {
+          "name": "furuhashilab/Hackathon_Dec_RitoYamasaki",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-20",
+          "pushedAt": "2026-12-22"
+        },
+        {
           "name": "furuhashilab/Hackathon_Oct_RitoYamasaki",
           "isFork": false,
           "stars": 0,
@@ -16676,8 +16799,8 @@
       "login": "mapbytomoya",
       "name": null,
       "totals": {
-        "commits": 86,
-        "issues": 62,
+        "commits": 106,
+        "issues": 63,
         "pullRequests": 22,
         "reviews": 0
       },
@@ -17105,11 +17228,20 @@
         },
         {
           "month": "2026-12",
-          "commits": 0,
-          "issues": 0,
+          "commits": 20,
+          "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
-          "repos": []
+          "repos": [
+            {
+              "name": "mapbytomoya/yokoze-raindrop",
+              "count": 10
+            },
+            {
+              "name": "furuhashilab/Hackathon_Dec_TomoyaAiko",
+              "count": 10
+            }
+          ]
         }
       ],
       "daily": [
@@ -17232,6 +17364,10 @@
         {
           "date": "2026-12-21",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 21
         }
       ],
       "topRepositories": [
@@ -17242,6 +17378,14 @@
         {
           "name": "mapbytomoya/YOKOZEToioetsmap202602",
           "count": 14
+        },
+        {
+          "name": "mapbytomoya/yokoze-raindrop",
+          "count": 10
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_TomoyaAiko",
+          "count": 10
         },
         {
           "name": "furuhashilab/labintroductionvideo_2026",
@@ -17266,14 +17410,6 @@
         {
           "name": "furuhashilab/plateau-cityhack-2026-hokudai-son",
           "count": 4
-        },
-        {
-          "name": "furuhashilab/furuhashilab-drone-territory-sandbox",
-          "count": 3
-        },
-        {
-          "name": "furuhashilab/Hackathon_Oct_TomoyaAiko",
-          "count": 2
         }
       ],
       "repos": [
@@ -17283,7 +17419,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-21",
-          "pushedAt": "2026-12-21"
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "mapbytomoya/furuhashilab-drone-territory-sandbox",
@@ -17356,6 +17492,14 @@
           "forks": 0,
           "createdAt": "2026-07-07",
           "pushedAt": "2026-07-07"
+        },
+        {
+          "name": "furuhashilab/Hackathon_Dec_TomoyaAiko",
+          "isFork": false,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-21",
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "furuhashilab/circuitforge-ai",
@@ -19814,7 +19958,7 @@
       "login": "Kanoko4",
       "name": null,
       "totals": {
-        "commits": 77,
+        "commits": 78,
         "issues": 2,
         "pullRequests": 2,
         "reviews": 0
@@ -20199,14 +20343,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 1,
+          "commits": 2,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/Hackathon_Dec_KanokoFujiwara",
-              "count": 1
+              "count": 2
             }
           ]
         }
@@ -20263,6 +20407,10 @@
         {
           "date": "2026-12-21",
           "count": 1
+        },
+        {
+          "date": "2026-12-22",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -20284,7 +20432,7 @@
         },
         {
           "name": "furuhashilab/Hackathon_Dec_KanokoFujiwara",
-          "count": 1
+          "count": 2
         }
       ],
       "repos": [
@@ -20294,7 +20442,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-21",
-          "pushedAt": "2026-12-21"
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_KanokoFujiwara",
@@ -20318,7 +20466,7 @@
       "login": "miwamiwa-76",
       "name": null,
       "totals": {
-        "commits": 50,
+        "commits": 54,
         "issues": 3,
         "pullRequests": 0,
         "reviews": 0
@@ -20693,14 +20841,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 13,
+          "commits": 17,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
               "name": "furuhashilab/Hackathon_Dec_MiwaYonekubo",
-              "count": 12
+              "count": 16
             },
             {
               "name": "furuhashilab/2026gsc_MiwaYonekubo",
@@ -20753,6 +20901,10 @@
         {
           "date": "2026-12-21",
           "count": 12
+        },
+        {
+          "date": "2026-12-22",
+          "count": 4
         }
       ],
       "topRepositories": [
@@ -20762,7 +20914,7 @@
         },
         {
           "name": "furuhashilab/Hackathon_Dec_MiwaYonekubo",
-          "count": 12
+          "count": 16
         },
         {
           "name": "furuhashilab/Hackathon_Oct_MiwaYonekubo",
@@ -20784,7 +20936,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-21",
-          "pushedAt": "2026-12-21"
+          "pushedAt": "2026-12-22"
         },
         {
           "name": "furuhashilab/Hackathon_Oct_MiwaYonekubo",
