@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:42:06.488Z",
+  "generated_at": "2026-12-23T20:28:00.190Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -3227,20 +3227,20 @@
       ],
       "repos": [
         {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-22"
+        },
+        {
           "name": "mapconcierge/MediumArchive4furuhashilab",
           "isFork": false,
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
           "pushedAt": "2026-12-22"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-21"
         },
         {
           "name": "mapconcierge/muse-inference",
@@ -10820,7 +10820,7 @@
       "totals": {
         "commits": 288,
         "issues": 17,
-        "pullRequests": 58,
+        "pullRequests": 67,
         "reviews": 1
       },
       "monthly": [
@@ -11351,7 +11351,7 @@
           "month": "2026-12",
           "commits": 71,
           "issues": 3,
-          "pullRequests": 20,
+          "pullRequests": 29,
           "reviews": 0,
           "repos": [
             {
@@ -11665,6 +11665,10 @@
         {
           "date": "2026-12-22",
           "count": 8
+        },
+        {
+          "date": "2026-12-23",
+          "count": 10
         }
       ],
       "topRepositories": [
@@ -11717,6 +11721,14 @@
           "forks": 0,
           "createdAt": "2026-12-22",
           "pushedAt": "2026-12-22"
+        },
+        {
+          "name": "yudai1206/Hackathon_Dec_YudaiKato",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-23",
+          "pushedAt": "2026-12-21"
         },
         {
           "name": "yudai1206/2026gsc_YudaiKato",
@@ -11914,7 +11926,7 @@
           "name": "furuhashilab/Hackathon_Dec_YudaiKato",
           "isFork": false,
           "stars": 0,
-          "forks": 0,
+          "forks": 1,
           "createdAt": "2026-12-20",
           "pushedAt": "2026-12-21"
         },
@@ -11948,7 +11960,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-12-20"
+          "pushedAt": "2026-12-23"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
