@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T20:28:00.190Z",
+  "generated_at": "2026-12-24T20:29:02.498Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -3227,20 +3227,20 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-22"
-        },
-        {
           "name": "mapconcierge/MediumArchive4furuhashilab",
           "isFork": false,
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-22"
+          "pushedAt": "2026-12-24"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-23"
         },
         {
           "name": "mapconcierge/muse-inference",
@@ -3261,7 +3261,7 @@
         {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
-          "stars": 21,
+          "stars": 22,
           "forks": 2,
           "createdAt": "2026-09-15",
           "pushedAt": "2026-12-14"
@@ -6099,7 +6099,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-22",
-          "pushedAt": "2026-12-22"
+          "pushedAt": "2026-12-24"
         },
         {
           "name": "furuhashilab/2026gsc_AkiSato",
@@ -6887,7 +6887,7 @@
       "login": "shocpsa",
       "name": "ShotaArakawa",
       "totals": {
-        "commits": 196,
+        "commits": 197,
         "issues": 25,
         "pullRequests": 0,
         "reviews": 0
@@ -7333,7 +7333,7 @@
         },
         {
           "month": "2026-12",
-          "commits": 12,
+          "commits": 13,
           "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
@@ -7343,12 +7343,12 @@
               "count": 5
             },
             {
-              "name": "furuhashilab/YokozeGacha_Flowerpot",
+              "name": "furuhashilab/2026gsc_ShotaArakawa",
               "count": 4
             },
             {
-              "name": "furuhashilab/2026gsc_ShotaArakawa",
-              "count": 3
+              "name": "furuhashilab/YokozeGacha_Flowerpot",
+              "count": 4
             }
           ]
         }
@@ -7589,6 +7589,10 @@
         {
           "date": "2026-12-22",
           "count": 2
+        },
+        {
+          "date": "2026-12-24",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -7602,7 +7606,7 @@
         },
         {
           "name": "furuhashilab/2026gsc_ShotaArakawa",
-          "count": 17
+          "count": 18
         },
         {
           "name": "furuhashilab/MtBUKO3D4capsule",
@@ -7680,7 +7684,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-04",
-          "pushedAt": "2026-12-03"
+          "pushedAt": "2026-12-24"
         },
         {
           "name": "furuhashilab/Nov_2025VF_hackathon",
