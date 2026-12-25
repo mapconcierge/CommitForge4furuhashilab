@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:29:02.498Z",
+  "generated_at": "2026-12-25T20:25:58.903Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1767,
+        "commits": 1784,
         "issues": 405,
-        "pullRequests": 77,
+        "pullRequests": 82,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 111,
+          "commits": 128,
           "issues": 6,
-          "pullRequests": 5,
+          "pullRequests": 10,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 80
+              "count": 97
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3168,7 +3168,7 @@
         },
         {
           "date": "2026-12-15",
-          "count": 1
+          "count": 2
         },
         {
           "date": "2026-12-17",
@@ -3181,12 +3181,16 @@
         {
           "date": "2026-12-20",
           "count": 1
+        },
+        {
+          "date": "2026-12-25",
+          "count": 21
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 192
+          "count": 209
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3227,12 +3231,12 @@
       ],
       "repos": [
         {
-          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
-          "stars": 0,
-          "forks": 1,
-          "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-24"
+          "stars": 22,
+          "forks": 2,
+          "createdAt": "2026-09-15",
+          "pushedAt": "2026-12-25"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3240,7 +3244,15 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-23"
+          "pushedAt": "2026-12-24"
+        },
+        {
+          "name": "mapconcierge/MediumArchive4furuhashilab",
+          "isFork": false,
+          "stars": 0,
+          "forks": 1,
+          "createdAt": "2026-08-16",
+          "pushedAt": "2026-12-24"
         },
         {
           "name": "mapconcierge/muse-inference",
@@ -3257,14 +3269,6 @@
           "forks": 0,
           "createdAt": "2026-12-17",
           "pushedAt": "2026-12-17"
-        },
-        {
-          "name": "mapconcierge/KMLEarthPro",
-          "isFork": false,
-          "stars": 22,
-          "forks": 2,
-          "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-14"
         },
         {
           "name": "mapconcierge/ace-music-v1-flash",
@@ -10824,7 +10828,7 @@
       "totals": {
         "commits": 288,
         "issues": 17,
-        "pullRequests": 67,
+        "pullRequests": 69,
         "reviews": 1
       },
       "monthly": [
@@ -11355,7 +11359,7 @@
           "month": "2026-12",
           "commits": 71,
           "issues": 3,
-          "pullRequests": 29,
+          "pullRequests": 31,
           "reviews": 0,
           "repos": [
             {
@@ -11673,6 +11677,10 @@
         {
           "date": "2026-12-23",
           "count": 10
+        },
+        {
+          "date": "2026-12-25",
+          "count": 2
         }
       ],
       "topRepositories": [
@@ -11964,7 +11972,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-12-23"
+          "pushedAt": "2026-12-25"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
@@ -15876,6 +15884,10 @@
         {
           "date": "2026-12-22",
           "count": 5
+        },
+        {
+          "date": "2026-12-25",
+          "count": 3
         }
       ],
       "topRepositories": [
