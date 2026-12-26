@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:25:58.903Z",
+  "generated_at": "2026-12-26T19:18:03.168Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1784,
-        "issues": 405,
-        "pullRequests": 82,
+        "commits": 1826,
+        "issues": 408,
+        "pullRequests": 91,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 128,
-          "issues": 6,
-          "pullRequests": 10,
+          "commits": 170,
+          "issues": 9,
+          "pullRequests": 19,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 97
+              "count": 138
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -1513,6 +1513,10 @@
             {
               "name": "mapconcierge/aomaly2026basic",
               "count": 12
+            },
+            {
+              "name": "mapconcierge/GPXdrawingTool",
+              "count": 1
             },
             {
               "name": "mapconcierge/NANKAcounter",
@@ -3185,12 +3189,16 @@
         {
           "date": "2026-12-25",
           "count": 21
+        },
+        {
+          "date": "2026-12-26",
+          "count": 54
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 209
+          "count": 250
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3233,18 +3241,10 @@
         {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
-          "stars": 22,
-          "forks": 2,
+          "stars": 36,
+          "forks": 6,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-25"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-24"
+          "pushedAt": "2026-12-26"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
@@ -3252,7 +3252,23 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-24"
+          "pushedAt": "2026-12-26"
+        },
+        {
+          "name": "mapconcierge/GPXdrawingTool",
+          "isFork": false,
+          "stars": 0,
+          "forks": 1,
+          "createdAt": "2025-07-08",
+          "pushedAt": "2026-12-26"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-25"
         },
         {
           "name": "mapconcierge/muse-inference",
@@ -3885,14 +3901,6 @@
           "forks": 0,
           "createdAt": "2025-10-19",
           "pushedAt": "2025-09-05"
-        },
-        {
-          "name": "mapconcierge/GPXdrawingTool",
-          "isFork": false,
-          "stars": 0,
-          "forks": 1,
-          "createdAt": "2025-07-08",
-          "pushedAt": "2025-07-30"
         },
         {
           "name": "mapconcierge/GPXtrackSplitter",
@@ -10828,7 +10836,7 @@
       "totals": {
         "commits": 288,
         "issues": 17,
-        "pullRequests": 69,
+        "pullRequests": 70,
         "reviews": 1
       },
       "monthly": [
@@ -11359,7 +11367,7 @@
           "month": "2026-12",
           "commits": 71,
           "issues": 3,
-          "pullRequests": 31,
+          "pullRequests": 32,
           "reviews": 0,
           "repos": [
             {
@@ -11681,6 +11689,10 @@
         {
           "date": "2026-12-25",
           "count": 2
+        },
+        {
+          "date": "2026-12-26",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -11972,7 +11984,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-12-25"
+          "pushedAt": "2026-12-26"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
