@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T19:18:03.168Z",
+  "generated_at": "2026-12-27T19:27:42.948Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1826,
+        "commits": 1851,
         "issues": 408,
-        "pullRequests": 91,
+        "pullRequests": 99,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 170,
+          "commits": 195,
           "issues": 9,
-          "pullRequests": 19,
+          "pullRequests": 27,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 138
+              "count": 163
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3193,12 +3193,16 @@
         {
           "date": "2026-12-26",
           "count": 54
+        },
+        {
+          "date": "2026-12-27",
+          "count": 33
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 250
+          "count": 275
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3241,9 +3245,17 @@
         {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
-          "stars": 36,
-          "forks": 6,
+          "stars": 52,
+          "forks": 7,
           "createdAt": "2026-09-15",
+          "pushedAt": "2026-12-27"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
           "pushedAt": "2026-12-26"
         },
         {
@@ -3261,14 +3273,6 @@
           "forks": 1,
           "createdAt": "2025-07-08",
           "pushedAt": "2026-12-26"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-25"
         },
         {
           "name": "mapconcierge/muse-inference",
@@ -7688,7 +7692,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-10-08",
-          "pushedAt": "2026-11-12"
+          "pushedAt": "2026-12-27"
         },
         {
           "name": "furuhashilab/2026gsc_ShotaArakawa",
@@ -7696,7 +7700,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-04",
-          "pushedAt": "2026-12-24"
+          "pushedAt": "2026-12-27"
         },
         {
           "name": "furuhashilab/Nov_2025VF_hackathon",
@@ -12555,7 +12559,7 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 309,
+        "commits": 310,
         "issues": 45,
         "pullRequests": 30,
         "reviews": 0
@@ -13103,7 +13107,7 @@
         },
         {
           "month": "2026-12",
-          "commits": 45,
+          "commits": 46,
           "issues": 0,
           "pullRequests": 11,
           "reviews": 0,
@@ -13114,7 +13118,7 @@
             },
             {
               "name": "usakooon/YokozeShadeMap",
-              "count": 8
+              "count": 9
             }
           ]
         }
@@ -13467,6 +13471,10 @@
         {
           "date": "2026-12-21",
           "count": 9
+        },
+        {
+          "date": "2026-12-27",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -13518,7 +13526,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-12-21",
-          "pushedAt": "2026-12-21"
+          "pushedAt": "2026-12-27"
         },
         {
           "name": "usakooon/gci-learning-portfolio",
