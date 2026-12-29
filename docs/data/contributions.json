@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:27:42.948Z",
+  "generated_at": "2026-12-29T00:05:28.484Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1851,
+        "commits": 1883,
         "issues": 408,
-        "pullRequests": 99,
+        "pullRequests": 107,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 195,
+          "commits": 227,
           "issues": 9,
-          "pullRequests": 27,
+          "pullRequests": 35,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 163
+              "count": 195
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3197,12 +3197,20 @@
         {
           "date": "2026-12-27",
           "count": 33
+        },
+        {
+          "date": "2026-12-28",
+          "count": 34
+        },
+        {
+          "date": "2026-12-29",
+          "count": 7
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 275
+          "count": 307
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3245,10 +3253,10 @@
         {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
-          "stars": 52,
-          "forks": 7,
+          "stars": 55,
+          "forks": 8,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-27"
+          "pushedAt": "2026-12-28"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -3256,7 +3264,7 @@
           "stars": 1,
           "forks": 3,
           "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-26"
+          "pushedAt": "2026-12-27"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
@@ -3313,6 +3321,14 @@
           "forks": 0,
           "createdAt": "2026-12-07",
           "pushedAt": "2026-12-07"
+        },
+        {
+          "name": "mapconcierge/ml-depth-pro-2",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-28",
+          "pushedAt": "2026-11-20"
         },
         {
           "name": "mapconcierge/glTF2OSM3D",
@@ -4833,14 +4849,6 @@
           "forks": 0,
           "createdAt": "2019-01-27",
           "pushedAt": "2019-01-27"
-        },
-        {
-          "name": "mapconcierge/un-vector-tile-toolkit.github.io",
-          "isFork": true,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2019-02-12",
-          "pushedAt": "2019-01-07"
         },
         {
           "name": "furuhashilab/ITskillBootCamp2026",
