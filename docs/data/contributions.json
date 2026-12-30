@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T21:45:19.318Z",
+  "generated_at": "2026-12-30T21:04:47.453Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1902,
+        "commits": 1913,
         "issues": 408,
-        "pullRequests": 109,
+        "pullRequests": 112,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 246,
+          "commits": 257,
           "issues": 9,
-          "pullRequests": 37,
+          "pullRequests": 40,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 214
+              "count": 225
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3204,13 +3204,17 @@
         },
         {
           "date": "2026-12-29",
-          "count": 27
+          "count": 28
+        },
+        {
+          "date": "2026-12-30",
+          "count": 13
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 326
+          "count": 337
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3253,10 +3257,10 @@
         {
           "name": "mapconcierge/KMLEarthPro",
           "isFork": false,
-          "stars": 55,
+          "stars": 56,
           "forks": 8,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-29"
+          "pushedAt": "2026-12-30"
         },
         {
           "name": "mapconcierge/CommitForge4furuhashilab",
@@ -10848,7 +10852,7 @@
       "totals": {
         "commits": 356,
         "issues": 17,
-        "pullRequests": 77,
+        "pullRequests": 78,
         "reviews": 1
       },
       "monthly": [
@@ -11379,7 +11383,7 @@
           "month": "2026-12",
           "commits": 139,
           "issues": 3,
-          "pullRequests": 39,
+          "pullRequests": 40,
           "reviews": 0,
           "repos": [
             {
@@ -11709,6 +11713,10 @@
         {
           "date": "2026-12-29",
           "count": 13
+        },
+        {
+          "date": "2026-12-30",
+          "count": 1
         }
       ],
       "topRepositories": [
@@ -12000,7 +12008,7 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-07-22",
-          "pushedAt": "2026-12-29"
+          "pushedAt": "2026-12-30"
         },
         {
           "name": "furuhashilab/Youth2_Hackathon",
@@ -12571,9 +12579,9 @@
       "login": "usakooon",
       "name": "Hinako Terado",
       "totals": {
-        "commits": 313,
+        "commits": 331,
         "issues": 45,
-        "pullRequests": 31,
+        "pullRequests": 35,
         "reviews": 0
       },
       "monthly": [
@@ -13119,9 +13127,9 @@
         },
         {
           "month": "2026-12",
-          "commits": 49,
+          "commits": 67,
           "issues": 0,
-          "pullRequests": 12,
+          "pullRequests": 16,
           "reviews": 0,
           "repos": [
             {
@@ -13130,7 +13138,7 @@
             },
             {
               "name": "usakooon/YokozeShadeMap",
-              "count": 12
+              "count": 30
             }
           ]
         }
@@ -13490,7 +13498,11 @@
         },
         {
           "date": "2026-12-29",
-          "count": 4
+          "count": 11
+        },
+        {
+          "date": "2026-12-30",
+          "count": 15
         }
       ],
       "topRepositories": [
@@ -13505,6 +13517,10 @@
         {
           "name": "usakooon/ChurchOrientationAngle_webpages",
           "count": 35
+        },
+        {
+          "name": "usakooon/YokozeShadeMap",
+          "count": 30
         },
         {
           "name": "usakooon/theta_3dgs_Sagamihara",
@@ -13529,10 +13545,6 @@
         {
           "name": "usakooon/usakooon3",
           "count": 13
-        },
-        {
-          "name": "usakooon/YokozeShadeMap",
-          "count": 12
         }
       ],
       "repos": [
@@ -13540,9 +13552,9 @@
           "name": "usakooon/YokozeShadeMap",
           "isFork": false,
           "stars": 0,
-          "forks": 0,
+          "forks": 1,
           "createdAt": "2026-12-21",
-          "pushedAt": "2026-12-29"
+          "pushedAt": "2026-12-30"
         },
         {
           "name": "usakooon/gci-learning-portfolio",
