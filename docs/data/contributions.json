@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:04:47.453Z",
+  "generated_at": "2026-12-31T21:13:45.581Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1913,
-        "issues": 408,
-        "pullRequests": 112,
+        "commits": 1934,
+        "issues": 409,
+        "pullRequests": 117,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 257,
-          "issues": 9,
-          "pullRequests": 40,
+          "commits": 278,
+          "issues": 10,
+          "pullRequests": 45,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 225
+              "count": 246
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -3209,12 +3209,16 @@
         {
           "date": "2026-12-30",
           "count": 13
+        },
+        {
+          "date": "2026-12-31",
+          "count": 28
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 337
+          "count": 358
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3260,15 +3264,7 @@
           "stars": 56,
           "forks": 8,
           "createdAt": "2026-09-15",
-          "pushedAt": "2026-12-30"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-29"
+          "pushedAt": "2026-12-31"
         },
         {
           "name": "mapconcierge/MediumArchive4furuhashilab",
@@ -3276,7 +3272,23 @@
           "stars": 0,
           "forks": 1,
           "createdAt": "2026-08-16",
-          "pushedAt": "2026-12-26"
+          "pushedAt": "2026-12-31"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
+          "pushedAt": "2026-12-30"
+        },
+        {
+          "name": "mapconcierge/equaltiles",
+          "isFork": true,
+          "stars": 0,
+          "forks": 0,
+          "createdAt": "2026-12-31",
+          "pushedAt": "2026-12-28"
         },
         {
           "name": "mapconcierge/GPXdrawingTool",
@@ -4845,14 +4857,6 @@
           "forks": 0,
           "createdAt": "2025-10-14",
           "pushedAt": "2019-02-07"
-        },
-        {
-          "name": "mapconcierge/belkirk-jekyll-demo",
-          "isFork": false,
-          "stars": 0,
-          "forks": 0,
-          "createdAt": "2019-01-27",
-          "pushedAt": "2019-01-27"
         },
         {
           "name": "furuhashilab/ITskillBootCamp2026",
