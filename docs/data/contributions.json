@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:13:45.581Z",
+  "generated_at": "2027-01-01T21:36:27.305Z",
   "history_start": "2023-04-01",
   "settings": {
     "default_period": "academic_year",
@@ -33,9 +33,9 @@
       "login": "mapconcierge",
       "name": "Taichi FURUHASHI",
       "totals": {
-        "commits": 1934,
-        "issues": 409,
-        "pullRequests": 117,
+        "commits": 1962,
+        "issues": 411,
+        "pullRequests": 127,
         "reviews": 0
       },
       "monthly": [
@@ -1497,14 +1497,14 @@
         },
         {
           "month": "2026-12",
-          "commits": 278,
-          "issues": 10,
-          "pullRequests": 45,
+          "commits": 292,
+          "issues": 11,
+          "pullRequests": 50,
           "reviews": 0,
           "repos": [
             {
               "name": "mapconcierge/KMLEarthPro",
-              "count": 246
+              "count": 260
             },
             {
               "name": "mapconcierge/MapboxStudio4styling",
@@ -1525,6 +1525,19 @@
             {
               "name": "furuhashilab/LearnMapTiles",
               "count": 1
+            }
+          ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 14,
+          "issues": 1,
+          "pullRequests": 5,
+          "reviews": 0,
+          "repos": [
+            {
+              "name": "mapconcierge/KMLEarthPro",
+              "count": 14
             }
           ]
         }
@@ -3213,12 +3226,16 @@
         {
           "date": "2026-12-31",
           "count": 28
+        },
+        {
+          "date": "2027-01-01",
+          "count": 40
         }
       ],
       "topRepositories": [
         {
           "name": "mapconcierge/KMLEarthPro",
-          "count": 358
+          "count": 372
         },
         {
           "name": "sotm-asia/sotm-asia-2026-website",
@@ -3264,6 +3281,14 @@
           "stars": 56,
           "forks": 8,
           "createdAt": "2026-09-15",
+          "pushedAt": "2027-01-01"
+        },
+        {
+          "name": "mapconcierge/CommitForge4furuhashilab",
+          "isFork": false,
+          "stars": 1,
+          "forks": 3,
+          "createdAt": "2026-08-15",
           "pushedAt": "2026-12-31"
         },
         {
@@ -3273,14 +3298,6 @@
           "forks": 1,
           "createdAt": "2026-08-16",
           "pushedAt": "2026-12-31"
-        },
-        {
-          "name": "mapconcierge/CommitForge4furuhashilab",
-          "isFork": false,
-          "stars": 1,
-          "forks": 3,
-          "createdAt": "2026-08-15",
-          "pushedAt": "2026-12-30"
         },
         {
           "name": "mapconcierge/equaltiles",
@@ -5722,6 +5739,14 @@
               "count": 2
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -6638,6 +6663,14 @@
               "count": 8
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -7383,6 +7416,14 @@
               "count": 4
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -8154,6 +8195,14 @@
               "count": 3
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -8781,6 +8830,14 @@
           "month": "2026-12",
           "commits": 0,
           "issues": 1,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
           "pullRequests": 0,
           "reviews": 0,
           "repos": []
@@ -9442,6 +9499,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -9635,7 +9700,7 @@
       "login": "chihana-0421",
       "name": null,
       "totals": {
-        "commits": 118,
+        "commits": 120,
         "issues": 10,
         "pullRequests": 0,
         "reviews": 0
@@ -10048,13 +10113,30 @@
         },
         {
           "month": "2026-12",
-          "commits": 1,
+          "commits": 2,
           "issues": 1,
           "pullRequests": 0,
           "reviews": 0,
           "repos": [
             {
+              "name": "furuhashilab/2026gsc_ChihanaUsui",
+              "count": 1
+            },
+            {
               "name": "furuhashilab/Hackathon_Dec_Chihanausui",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 1,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": [
+            {
+              "name": "furuhashilab/2026gsc_ChihanaUsui",
               "count": 1
             }
           ]
@@ -10152,12 +10234,16 @@
         {
           "date": "2026-12-22",
           "count": 1
+        },
+        {
+          "date": "2027-01-01",
+          "count": 2
         }
       ],
       "topRepositories": [
         {
           "name": "furuhashilab/2026gsc_ChihanaUsui",
-          "count": 46
+          "count": 47
         },
         {
           "name": "furuhashilab/KnowledgeDistillation2026",
@@ -10219,7 +10305,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-04",
-          "pushedAt": "2026-11-08"
+          "pushedAt": "2027-01-01"
         },
         {
           "name": "furuhashilab/2025gsc-ChihanaUsui",
@@ -10669,6 +10755,14 @@
               "count": 3
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -11411,6 +11505,14 @@
               "count": 2
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -12446,6 +12548,14 @@
               "count": 12
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -13145,6 +13255,14 @@
               "count": 30
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -14325,6 +14443,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -15394,6 +15520,14 @@
               "count": 2
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -16863,7 +16997,7 @@
           "stars": 0,
           "forks": 0,
           "createdAt": "2026-08-03",
-          "pushedAt": "2026-11-09"
+          "pushedAt": "2027-01-01"
         },
         {
           "name": "furuhashilab/2025gsc_RitoYamasaki",
@@ -17322,6 +17456,14 @@
               "count": 10
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -18002,6 +18144,14 @@
           "pullRequests": 0,
           "reviews": 0,
           "repos": []
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -18453,6 +18603,14 @@
               "count": 14
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -18968,6 +19126,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -19446,6 +19612,14 @@
         },
         {
           "month": "2026-12",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
+        },
+        {
+          "month": "2027-01",
           "commits": 0,
           "issues": 0,
           "pullRequests": 0,
@@ -19949,6 +20123,14 @@
           "pullRequests": 0,
           "reviews": 0,
           "repos": []
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -20433,6 +20615,14 @@
               "count": 2
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -20935,6 +21125,14 @@
               "count": 1
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
@@ -21425,6 +21623,14 @@
               "count": 8
             }
           ]
+        },
+        {
+          "month": "2027-01",
+          "commits": 0,
+          "issues": 0,
+          "pullRequests": 0,
+          "reviews": 0,
+          "repos": []
         }
       ],
       "daily": [
